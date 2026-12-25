@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nullsplit"
+version = "0.1.0"
+description = "Separate topology from weight placement in rewiring-null comparisons"
+readme = "README.md"
+# Exact reproduction of the shipped results needs the versions in requirements.txt: the
+# PCG64 stream and read_graphml node ordering are version-sensitive, and the regression
+# fixtures were generated with numpy 2.4.2 and networkx 3.6.1.
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "networkx>=3.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "scipy>=1.11", "matplotlib>=3.8"]
+# nullsplit.pruning only. torchvision is needed for the image datasets, which are cached
+# outside the package tree under NULLSPLIT_DATA.
+torch = ["torch>=2.0", "torchvision>=0.15"]
+# scripts/fetch_connectomes.py, to read the braingraph.org release (.7z)
+data = ["py7zr>=0.20"]
+
+[tool.setuptools]
+packages = ["nullsplit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: runs a real null ensemble or trains a network; excluded from the fast suite",
+]

@@ -1,0 +1,11 @@
+# Versions used to produce the results in results/. numpy and networkx matter for exact
+# reproduction (random streams and graph node order); the others can vary.
+numpy==2.4.2
+networkx==3.6.1
+scipy==1.17.0
+matplotlib==3.10.8
+pytest>=8
+# Only for the pruning case study (nullsplit.pruning). Install the build that matches your
+# CUDA version from pytorch.org; the results were produced with torch 2.11.0 (CUDA 12.8).
+torch==2.11.0
+torchvision==0.26.0

@@ -1,0 +1,1748 @@
+{
+ "weights": {
+  "ResNet-20 seed 0": {
+   "kept": 13545,
+   "change": 0.8550230470861182,
+   "signs_changed": 0.188187523071244,
+   "magnitude_correlation": 0.6166615809886686,
+   "magnitude_over_pool_0": 1.0139140863532279,
+   "magnitude_over_pool_1000": 1.1389810891770231,
+   "layers": [
+    {
+     "shape": [
+      16,
+      3,
+      3,
+      3
+     ],
+     "fan_in": 27,
+     "kept": 191,
+     "change": 1.2927368032596545,
+     "signs_changed": 0.19895287958115182,
+     "magnitude_correlation": 0.4627202672202144,
+     "magnitude_over_pool_0": 1.0436626781429321,
+     "magnitude_over_pool_1000": 1.3150377991440292
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 265,
+     "change": 1.3214070252409098,
+     "signs_changed": 0.24528301886792453,
+     "magnitude_correlation": 0.5135052376268765,
+     "magnitude_over_pool_0": 1.048369660545544,
+     "magnitude_over_pool_1000": 1.3546784628614343
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 303,
+     "change": 1.173029832376104,
+     "signs_changed": 0.2739273927392739,
+     "magnitude_correlation": 0.4554240683777122,
+     "magnitude_over_pool_0": 0.9669401277980813,
+     "magnitude_over_pool_1000": 1.1792705803881558
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 337,
+     "change": 1.068128795773098,
+     "signs_changed": 0.2314540059347181,
+     "magnitude_correlation": 0.44130748047424007,
+     "magnitude_over_pool_0": 1.0015224917516068,
+     "magnitude_over_pool_1000": 1.1690303985091792
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 222,
+     "change": 0.9582512153448428,
+     "signs_changed": 0.23873873873873874,
+     "magnitude_correlation": 0.498658711897538,
+     "magnitude_over_pool_0": 0.9614340002021405,
+     "magnitude_over_pool_1000": 1.1630605798606197
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 275,
+     "change": 0.7957747801775208,
+     "signs_changed": 0.20727272727272728,
+     "magnitude_correlation": 0.5856328906671838,
+     "magnitude_over_pool_0": 1.0148442024736044,
+     "magnitude_over_pool_1000": 1.12146492180833
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 181,
+     "change": 0.5666834331909819,
+     "signs_changed": 0.14917127071823205,
+     "magnitude_correlation": 0.712640170800211,
+     "magnitude_over_pool_0": 1.055211652109718,
+     "magnitude_over_pool_1000": 1.045304104412969
+    },
+    {
+     "shape": [
+      32,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 582,
+     "change": 0.671131346575387,
+     "signs_changed": 0.17869415807560138,
+     "magnitude_correlation": 0.640815189926399,
+     "magnitude_over_pool_0": 1.0126817483580555,
+     "magnitude_over_pool_1000": 1.0845219746342336
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 818,
+     "change": 0.8250218612613497,
+     "signs_changed": 0.21026894865525672,
+     "magnitude_correlation": 0.5348416580386858,
+     "magnitude_over_pool_0": 0.9607350196850015,
+     "magnitude_over_pool_1000": 1.0444599655366078
+    },
+    {
+     "shape": [
+      32,
+      16,
+      1,
+      1
+     ],
+     "fan_in": 16,
+     "kept": 152,
+     "change": 0.35709867343287305,
+     "signs_changed": 0.10526315789473684,
+     "magnitude_correlation": 0.8473927396238151,
+     "magnitude_over_pool_0": 0.956189779850054,
+     "magnitude_over_pool_1000": 1.0636662754800232
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 761,
+     "change": 0.8332060163697931,
+     "signs_changed": 0.23127463863337713,
+     "magnitude_correlation": 0.5736531498674259,
+     "magnitude_over_pool_0": 0.9788679956394457,
+     "magnitude_over_pool_1000": 1.1338150325263956
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 534,
+     "change": 0.6846094951674109,
+     "signs_changed": 0.19662921348314608,
+     "magnitude_correlation": 0.635562991038491,
+     "magnitude_over_pool_0": 1.031961793219416,
+     "magnitude_over_pool_1000": 1.103470503655862
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 646,
+     "change": 0.6398376664281471,
+     "signs_changed": 0.1873065015479876,
+     "magnitude_correlation": 0.6667564379231795,
+     "magnitude_over_pool_0": 1.0551358071628008,
+     "magnitude_over_pool_1000": 1.1072325586641092
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 410,
+     "change": 0.5912061950049987,
+     "signs_changed": 0.17560975609756097,
+     "magnitude_correlation": 0.7093709786821124,
+     "magnitude_over_pool_0": 1.0163589218896383,
+     "magnitude_over_pool_1000": 1.1024218480592198
+    },
+    {
+     "shape": [
+      64,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 1396,
+     "change": 0.5587010739270551,
+     "signs_changed": 0.1497134670487106,
+     "magnitude_correlation": 0.6970496062797978,
+     "magnitude_over_pool_0": 1.042394194893179,
+     "magnitude_over_pool_1000": 1.1383308584874452
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1935,
+     "change": 0.736658202698346,
+     "signs_changed": 0.17467700258397933,
+     "magnitude_correlation": 0.5970858942035407,
+     "magnitude_over_pool_0": 0.988932496700008,
+     "magnitude_over_pool_1000": 1.07529645017692
+    },
+    {
+     "shape": [
+      64,
+      32,
+      1,
+      1
+     ],
+     "fan_in": 32,
+     "kept": 196,
+     "change": 0.29154767619328537,
+     "signs_changed": 0.09183673469387756,
+     "magnitude_correlation": 0.9002834933788473,
+     "magnitude_over_pool_0": 1.1103848402501781,
+     "magnitude_over_pool_1000": 1.2437098342551638
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1513,
+     "change": 0.7476154570347537,
+     "signs_changed": 0.18836748182419036,
+     "magnitude_correlation": 0.5804171292598085,
+     "magnitude_over_pool_0": 1.0201465901218385,
+     "magnitude_over_pool_1000": 1.1354908540801902
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1179,
+     "change": 0.6702453567376871,
+     "signs_changed": 0.19253604749787956,
+     "magnitude_correlation": 0.6247066774529595,
+     "magnitude_over_pool_0": 0.9862456864068677,
+     "magnitude_over_pool_1000": 1.0800061694944476
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1090,
+     "change": 0.5691612570625169,
+     "signs_changed": 0.17155963302752295,
+     "magnitude_correlation": 0.7120838961696467,
+     "magnitude_over_pool_0": 0.9741128540695132,
+     "magnitude_over_pool_1000": 1.0462636791679094
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 250,
+     "change": 0.7432873818053063,
+     "signs_changed": 0.196,
+     "magnitude_correlation": 0.586113442368464,
+     "magnitude_over_pool_0": 1.0212598480100195,
+     "magnitude_over_pool_1000": 1.297253995341565
+    },
+    {
+     "shape": [
+      10,
+      64
+     ],
+     "fan_in": 64,
+     "kept": 309,
+     "change": 1.373518959740753,
+     "signs_changed": 0.22330097087378642,
+     "magnitude_correlation": 0.5233178551433774,
+     "magnitude_over_pool_0": 1.097278520281034,
+     "magnitude_over_pool_1000": 1.2377639512129017
+    }
+   ],
+   "results_file": "pruning_cifar_imp95.json",
+   "theta_1000": "archive",
+   "device": "NVIDIA GeForce RTX 5070 Laptop GPU"
+  },
+  "ResNet-20 seed 1": {
+   "kept": 13545,
+   "change": 0.8310473869931072,
+   "signs_changed": 0.19269102990033224,
+   "magnitude_correlation": 0.6100354734722486,
+   "magnitude_over_pool_0": 1.0170021950300145,
+   "magnitude_over_pool_1000": 1.1418140368385556,
+   "layers": [
+    {
+     "shape": [
+      16,
+      3,
+      3,
+      3
+     ],
+     "fan_in": 27,
+     "kept": 174,
+     "change": 1.1456784621444134,
+     "signs_changed": 0.21839080459770116,
+     "magnitude_correlation": 0.5839709673762599,
+     "magnitude_over_pool_0": 0.9990016995034845,
+     "magnitude_over_pool_1000": 1.2308005836532465
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 240,
+     "change": 1.161161447391883,
+     "signs_changed": 0.325,
+     "magnitude_correlation": 0.44417490196780485,
+     "magnitude_over_pool_0": 1.0433899893285994,
+     "magnitude_over_pool_1000": 1.1831039063819957
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 265,
+     "change": 1.096000654938921,
+     "signs_changed": 0.25660377358490566,
+     "magnitude_correlation": 0.44070486107602114,
+     "magnitude_over_pool_0": 0.9836726314398009,
+     "magnitude_over_pool_1000": 1.1659186132089472
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 283,
+     "change": 0.8864096693721918,
+     "signs_changed": 0.24381625441696114,
+     "magnitude_correlation": 0.5814100775693523,
+     "magnitude_over_pool_0": 0.9740418024831523,
+     "magnitude_over_pool_1000": 1.120082240561225
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 261,
+     "change": 0.9414600549909977,
+     "signs_changed": 0.16091954022988506,
+     "magnitude_correlation": 0.4757104663400458,
+     "magnitude_over_pool_0": 0.9628307943618811,
+     "magnitude_over_pool_1000": 1.1221297952704983
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 366,
+     "change": 1.073621759859009,
+     "signs_changed": 0.226775956284153,
+     "magnitude_correlation": 0.48746582357506246,
+     "magnitude_over_pool_0": 0.9962929979989763,
+     "magnitude_over_pool_1000": 1.213195533382989
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 268,
+     "change": 0.9591382130642551,
+     "signs_changed": 0.208955223880597,
+     "magnitude_correlation": 0.46882634151934977,
+     "magnitude_over_pool_0": 0.9659876878435896,
+     "magnitude_over_pool_1000": 1.1546322555670423
+    },
+    {
+     "shape": [
+      32,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 607,
+     "change": 0.8398217354186909,
+     "signs_changed": 0.22899505766062603,
+     "magnitude_correlation": 0.5211515173290149,
+     "magnitude_over_pool_0": 0.9598672270854657,
+     "magnitude_over_pool_1000": 1.1109125943056037
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 934,
+     "change": 0.9139069942845683,
+     "signs_changed": 0.23447537473233404,
+     "magnitude_correlation": 0.5109847160152969,
+     "magnitude_over_pool_0": 1.0091407479623833,
+     "magnitude_over_pool_1000": 1.0899171830787686
+    },
+    {
+     "shape": [
+      32,
+      16,
+      1,
+      1
+     ],
+     "fan_in": 16,
+     "kept": 115,
+     "change": 0.3443442180204011,
+     "signs_changed": 0.06086956521739131,
+     "magnitude_correlation": 0.8366375594259446,
+     "magnitude_over_pool_0": 1.0923604783815408,
+     "magnitude_over_pool_1000": 1.2062273721148487
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 772,
+     "change": 0.875990355798429,
+     "signs_changed": 0.22797927461139897,
+     "magnitude_correlation": 0.510134644705395,
+     "magnitude_over_pool_0": 1.0164486126951737,
+     "magnitude_over_pool_1000": 1.1133504559252592
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 550,
+     "change": 0.7101549092368002,
+     "signs_changed": 0.18363636363636363,
+     "magnitude_correlation": 0.6148673790223079,
+     "magnitude_over_pool_0": 1.0638387270890561,
+     "magnitude_over_pool_1000": 1.1442490313088978
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 718,
+     "change": 0.6456545347088174,
+     "signs_changed": 0.18523676880222842,
+     "magnitude_correlation": 0.634305419748312,
+     "magnitude_over_pool_0": 1.032404653598705,
+     "magnitude_over_pool_1000": 1.0963956343696908
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 481,
+     "change": 0.5865526224211578,
+     "signs_changed": 0.18503118503118504,
+     "magnitude_correlation": 0.7079991648820051,
+     "magnitude_over_pool_0": 0.9900976781922726,
+     "magnitude_over_pool_1000": 1.047125394709958
+    },
+    {
+     "shape": [
+      64,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 1314,
+     "change": 0.6034614445029145,
+     "signs_changed": 0.1598173515981735,
+     "magnitude_correlation": 0.6942532126014529,
+     "magnitude_over_pool_0": 1.0222972604575047,
+     "magnitude_over_pool_1000": 1.1453679258248868
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1724,
+     "change": 0.7403061790012287,
+     "signs_changed": 0.20243619489559164,
+     "magnitude_correlation": 0.5928434587261988,
+     "magnitude_over_pool_0": 1.0067458204027724,
+     "magnitude_over_pool_1000": 1.0930674416607569
+    },
+    {
+     "shape": [
+      64,
+      32,
+      1,
+      1
+     ],
+     "fan_in": 32,
+     "kept": 208,
+     "change": 0.24637529329382996,
+     "signs_changed": 0.04807692307692308,
+     "magnitude_correlation": 0.9192236664942578,
+     "magnitude_over_pool_0": 1.134366782169539,
+     "magnitude_over_pool_1000": 1.2426931903750893
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1468,
+     "change": 0.7126906667485686,
+     "signs_changed": 0.18596730245231607,
+     "magnitude_correlation": 0.6177062097525434,
+     "magnitude_over_pool_0": 1.0058598865745316,
+     "magnitude_over_pool_1000": 1.1290085475141443
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1172,
+     "change": 0.6214451907221328,
+     "signs_changed": 0.17832764505119453,
+     "magnitude_correlation": 0.6962073881104556,
+     "magnitude_over_pool_0": 1.0063472550154677,
+     "magnitude_over_pool_1000": 1.083988892396552
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1085,
+     "change": 0.5657755663976815,
+     "signs_changed": 0.14654377880184333,
+     "magnitude_correlation": 0.7107020831816279,
+     "magnitude_over_pool_0": 1.0099894120199586,
+     "magnitude_over_pool_1000": 1.103464029146875
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 242,
+     "change": 0.6871880095176844,
+     "signs_changed": 0.17355371900826447,
+     "magnitude_correlation": 0.6962934077788414,
+     "magnitude_over_pool_0": 0.961094969393698,
+     "magnitude_over_pool_1000": 1.2358338867673995
+    },
+    {
+     "shape": [
+      10,
+      64
+     ],
+     "fan_in": 64,
+     "kept": 298,
+     "change": 1.4430558559915811,
+     "signs_changed": 0.20134228187919462,
+     "magnitude_correlation": 0.46815276864100397,
+     "magnitude_over_pool_0": 1.0825104073396583,
+     "magnitude_over_pool_1000": 1.2403569814536122
+    }
+   ],
+   "results_file": "pruning_cifar_imp95_seed1.json",
+   "theta_1000": "archive",
+   "device": "NVIDIA GeForce RTX 5070 Laptop GPU"
+  },
+  "ResNet-20 seed 2": {
+   "kept": 13545,
+   "change": 0.8273537772686702,
+   "signs_changed": 0.18981173864894796,
+   "magnitude_correlation": 0.6355700374364774,
+   "magnitude_over_pool_0": 1.023133218940395,
+   "magnitude_over_pool_1000": 1.144928329141128,
+   "layers": [
+    {
+     "shape": [
+      16,
+      3,
+      3,
+      3
+     ],
+     "fan_in": 27,
+     "kept": 199,
+     "change": 1.2102695161275694,
+     "signs_changed": 0.2562814070351759,
+     "magnitude_correlation": 0.5059300021890196,
+     "magnitude_over_pool_0": 1.0023284968956576,
+     "magnitude_over_pool_1000": 1.1669009812272142
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 330,
+     "change": 1.139136658896252,
+     "signs_changed": 0.23939393939393938,
+     "magnitude_correlation": 0.44720600907550967,
+     "magnitude_over_pool_0": 1.0486061597086365,
+     "magnitude_over_pool_1000": 1.193961220615622
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 281,
+     "change": 1.0936808600092867,
+     "signs_changed": 0.2206405693950178,
+     "magnitude_correlation": 0.5060162416663823,
+     "magnitude_over_pool_0": 0.9678968713701864,
+     "magnitude_over_pool_1000": 1.1292415369783242
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 256,
+     "change": 0.901394641512829,
+     "signs_changed": 0.16796875,
+     "magnitude_correlation": 0.5180171475418295,
+     "magnitude_over_pool_0": 1.0262012989989264,
+     "magnitude_over_pool_1000": 1.193675216094697
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 204,
+     "change": 0.9334354361757221,
+     "signs_changed": 0.22549019607843138,
+     "magnitude_correlation": 0.5471651404762344,
+     "magnitude_over_pool_0": 1.014757887995093,
+     "magnitude_over_pool_1000": 1.188531372047243
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 308,
+     "change": 1.1197658668873696,
+     "signs_changed": 0.21428571428571427,
+     "magnitude_correlation": 0.46371923221303457,
+     "magnitude_over_pool_0": 1.004321114758358,
+     "magnitude_over_pool_1000": 1.3077448054082115
+    },
+    {
+     "shape": [
+      16,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 247,
+     "change": 0.8143663876955752,
+     "signs_changed": 0.17813765182186234,
+     "magnitude_correlation": 0.4937272585516288,
+     "magnitude_over_pool_0": 1.0659961450282007,
+     "magnitude_over_pool_1000": 1.2309313381567712
+    },
+    {
+     "shape": [
+      32,
+      16,
+      3,
+      3
+     ],
+     "fan_in": 144,
+     "kept": 610,
+     "change": 0.7275826798538189,
+     "signs_changed": 0.18360655737704917,
+     "magnitude_correlation": 0.6575088572249679,
+     "magnitude_over_pool_0": 1.0498357823775564,
+     "magnitude_over_pool_1000": 1.1730127514326154
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 856,
+     "change": 0.9317378886832675,
+     "signs_changed": 0.23948598130841123,
+     "magnitude_correlation": 0.5375729858114336,
+     "magnitude_over_pool_0": 0.9725678650438451,
+     "magnitude_over_pool_1000": 1.1201390815589023
+    },
+    {
+     "shape": [
+      32,
+      16,
+      1,
+      1
+     ],
+     "fan_in": 16,
+     "kept": 138,
+     "change": 0.28491641508485965,
+     "signs_changed": 0.10144927536231885,
+     "magnitude_correlation": 0.9066515212104445,
+     "magnitude_over_pool_0": 1.0545695276295992,
+     "magnitude_over_pool_1000": 1.1575109521240077
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 677,
+     "change": 0.7388494342001263,
+     "signs_changed": 0.21861152141802068,
+     "magnitude_correlation": 0.580260146814533,
+     "magnitude_over_pool_0": 1.0053910272809092,
+     "magnitude_over_pool_1000": 1.054309492768723
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 535,
+     "change": 0.6365627193577693,
+     "signs_changed": 0.19813084112149532,
+     "magnitude_correlation": 0.669749508697365,
+     "magnitude_over_pool_0": 1.0196564137507802,
+     "magnitude_over_pool_1000": 1.0841332220620035
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 628,
+     "change": 0.5978806061557169,
+     "signs_changed": 0.19585987261146498,
+     "magnitude_correlation": 0.6954810001504508,
+     "magnitude_over_pool_0": 0.9933686781055678,
+     "magnitude_over_pool_1000": 1.0847743546807935
+    },
+    {
+     "shape": [
+      32,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 448,
+     "change": 0.5206940191452964,
+     "signs_changed": 0.13839285714285715,
+     "magnitude_correlation": 0.7471069161977735,
+     "magnitude_over_pool_0": 1.0599996521865303,
+     "magnitude_over_pool_1000": 1.1067851852858523
+    },
+    {
+     "shape": [
+      64,
+      32,
+      3,
+      3
+     ],
+     "fan_in": 288,
+     "kept": 1312,
+     "change": 0.6430318995358754,
+     "signs_changed": 0.17835365853658536,
+     "magnitude_correlation": 0.6547641845777692,
+     "magnitude_over_pool_0": 1.0213402364301014,
+     "magnitude_over_pool_1000": 1.1426604326264982
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1899,
+     "change": 0.7371039529058977,
+     "signs_changed": 0.1943127962085308,
+     "magnitude_correlation": 0.6112240169654226,
+     "magnitude_over_pool_0": 1.0383818788906487,
+     "magnitude_over_pool_1000": 1.1338114089662215
+    },
+    {
+     "shape": [
+      64,
+      32,
+      1,
+      1
+     ],
+     "fan_in": 32,
+     "kept": 199,
+     "change": 0.2933533919096982,
+     "signs_changed": 0.10050251256281408,
+     "magnitude_correlation": 0.8871730868961479,
+     "magnitude_over_pool_0": 1.1312114759777503,
+     "magnitude_over_pool_1000": 1.2047387745697093
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1380,
+     "change": 0.590755870424325,
+     "signs_changed": 0.1753623188405797,
+     "magnitude_correlation": 0.6940669732323445,
+     "magnitude_over_pool_0": 1.0065155593782753,
+     "magnitude_over_pool_1000": 1.0842586240466743
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1164,
+     "change": 0.58004335138647,
+     "signs_changed": 0.1718213058419244,
+     "magnitude_correlation": 0.7227442481842195,
+     "magnitude_over_pool_0": 0.9800321253573737,
+     "magnitude_over_pool_1000": 1.0705163752028848
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 1273,
+     "change": 0.5855414682903769,
+     "signs_changed": 0.17831893165750196,
+     "magnitude_correlation": 0.7008807489756027,
+     "magnitude_over_pool_0": 1.024581167605305,
+     "magnitude_over_pool_1000": 1.0981966123675984
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 294,
+     "change": 0.7486225747148099,
+     "signs_changed": 0.21428571428571427,
+     "magnitude_correlation": 0.6009561965392662,
+     "magnitude_over_pool_0": 0.9550229127597323,
+     "magnitude_over_pool_1000": 1.2489020067722467
+    },
+    {
+     "shape": [
+      10,
+      64
+     ],
+     "fan_in": 64,
+     "kept": 307,
+     "change": 1.440758088409906,
+     "signs_changed": 0.1791530944625407,
+     "magnitude_correlation": 0.4431822061525852,
+     "magnitude_over_pool_0": 1.0513554975847637,
+     "magnitude_over_pool_1000": 1.222441194125677
+    }
+   ],
+   "results_file": "pruning_cifar_imp95_seed2.json",
+   "theta_1000": "archive",
+   "device": "NVIDIA GeForce RTX 5070 Laptop GPU"
+  },
+  "VGG-16 seed 0": {
+   "kept": 735779,
+   "change": 0.5394402733881212,
+   "signs_changed": 0.1276347925124256,
+   "magnitude_correlation": 0.8009471063727732,
+   "magnitude_over_pool_0": 1.0170806445329323,
+   "magnitude_over_pool_1000": 1.0247797970573125,
+   "layers": [
+    {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "fan_in": 27,
+     "kept": 1380,
+     "change": 0.4818328589852159,
+     "signs_changed": 0.12971014492753624,
+     "magnitude_correlation": 0.8069555906214094,
+     "magnitude_over_pool_0": 1.019298955851404,
+     "magnitude_over_pool_1000": 1.0468763501000604
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 14934,
+     "change": 0.9719313165263406,
+     "signs_changed": 0.23583768581759743,
+     "magnitude_correlation": 0.44796706692140925,
+     "magnitude_over_pool_0": 1.0016612842234967,
+     "magnitude_over_pool_1000": 1.0484779670074595
+    },
+    {
+     "shape": [
+      128,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 29641,
+     "change": 0.6349820146328864,
+     "signs_changed": 0.18049323572079215,
+     "magnitude_correlation": 0.6475233935652982,
+     "magnitude_over_pool_0": 1.0043790912858572,
+     "magnitude_over_pool_1000": 1.020835262781464
+    },
+    {
+     "shape": [
+      128,
+      128,
+      3,
+      3
+     ],
+     "fan_in": 1152,
+     "kept": 50429,
+     "change": 0.6981588478668281,
+     "signs_changed": 0.2001824347101866,
+     "magnitude_correlation": 0.5988263840031887,
+     "magnitude_over_pool_0": 1.0040239109870026,
+     "magnitude_over_pool_1000": 1.0085130521559285
+    },
+    {
+     "shape": [
+      256,
+      128,
+      3,
+      3
+     ],
+     "fan_in": 1152,
+     "kept": 86785,
+     "change": 0.4821709483571784,
+     "signs_changed": 0.15017572161087744,
+     "magnitude_correlation": 0.7568302767490472,
+     "magnitude_over_pool_0": 1.0087792614184132,
+     "magnitude_over_pool_1000": 1.0108864730356373
+    },
+    {
+     "shape": [
+      256,
+      256,
+      3,
+      3
+     ],
+     "fan_in": 2304,
+     "kept": 123597,
+     "change": 0.4954376809119793,
+     "signs_changed": 0.1544697686837059,
+     "magnitude_correlation": 0.7464970872098787,
+     "magnitude_over_pool_0": 1.0100994313747038,
+     "magnitude_over_pool_1000": 1.0111944984378536
+    },
+    {
+     "shape": [
+      256,
+      256,
+      3,
+      3
+     ],
+     "fan_in": 2304,
+     "kept": 102318,
+     "change": 0.4516605812814058,
+     "signs_changed": 0.14211575675834165,
+     "magnitude_correlation": 0.7791186159125981,
+     "magnitude_over_pool_0": 1.0078771860407545,
+     "magnitude_over_pool_1000": 1.0095655358222329
+    },
+    {
+     "shape": [
+      512,
+      256,
+      3,
+      3
+     ],
+     "fan_in": 2304,
+     "kept": 124596,
+     "change": 0.28067821270915005,
+     "signs_changed": 0.08777167806350124,
+     "magnitude_correlation": 0.903418035524216,
+     "magnitude_over_pool_0": 1.0167033195014805,
+     "magnitude_over_pool_1000": 1.018114103976838
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 85168,
+     "change": 0.29163272696164905,
+     "signs_changed": 0.08934106706744317,
+     "magnitude_correlation": 0.8956260681406273,
+     "magnitude_over_pool_0": 1.0266697386019508,
+     "magnitude_over_pool_1000": 1.0347836555359176
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 44192,
+     "change": 0.25190143254418107,
+     "signs_changed": 0.07743482983345402,
+     "magnitude_correlation": 0.9217994590842872,
+     "magnitude_over_pool_0": 1.0408360997459818,
+     "magnitude_over_pool_1000": 1.048752946806989
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 26823,
+     "change": 0.241673604246532,
+     "signs_changed": 0.07542034820862692,
+     "magnitude_correlation": 0.9280415522842425,
+     "magnitude_over_pool_0": 1.0798591916626032,
+     "magnitude_over_pool_1000": 1.1064650800667466
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 23406,
+     "change": 0.2610030492578793,
+     "signs_changed": 0.073998120140135,
+     "magnitude_correlation": 0.9157281360551971,
+     "magnitude_over_pool_0": 1.1007709668091423,
+     "magnitude_over_pool_1000": 1.1401312029528567
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 18037,
+     "change": 0.30693300092198356,
+     "signs_changed": 0.08149914065531962,
+     "magnitude_correlation": 0.8868227446511976,
+     "magnitude_over_pool_0": 1.0919315148647,
+     "magnitude_over_pool_1000": 1.1512260359792335
+    },
+    {
+     "shape": [
+      10,
+      512
+     ],
+     "fan_in": 512,
+     "kept": 4473,
+     "change": 0.8745187783382432,
+     "signs_changed": 0.20277218868768165,
+     "magnitude_correlation": 0.572716629824193,
+     "magnitude_over_pool_0": 1.0321006473175585,
+     "magnitude_over_pool_1000": 1.045828753686423
+    }
+   ],
+   "results_file": "pruning_vgg16_imp95_rewind1000_seed0.json",
+   "theta_1000": "rebuilt from the configuration",
+   "device": "NVIDIA GeForce RTX 5070 Laptop GPU"
+  },
+  "VGG-16 seed 1": {
+   "kept": 735779,
+   "change": 0.5477968543403008,
+   "signs_changed": 0.12646732238892386,
+   "magnitude_correlation": 0.8002996729732751,
+   "magnitude_over_pool_0": 1.017147093467521,
+   "magnitude_over_pool_1000": 1.0260514298467471,
+   "layers": [
+    {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "fan_in": 27,
+     "kept": 1378,
+     "change": 0.46905268139526446,
+     "signs_changed": 0.13570391872278664,
+     "magnitude_correlation": 0.798016709638982,
+     "magnitude_over_pool_0": 1.025048249809364,
+     "magnitude_over_pool_1000": 1.0545255709728893
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 15516,
+     "change": 1.0195772925860664,
+     "signs_changed": 0.24207269914926527,
+     "magnitude_correlation": 0.43347635158522724,
+     "magnitude_over_pool_0": 1.0006722568044597,
+     "magnitude_over_pool_1000": 1.059088919988589
+    },
+    {
+     "shape": [
+      128,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 29694,
+     "change": 0.659438860999002,
+     "signs_changed": 0.1834040546911834,
+     "magnitude_correlation": 0.6280606011917386,
+     "magnitude_over_pool_0": 1.0049398652476378,
+     "magnitude_over_pool_1000": 1.021405191554265
+    },
+    {
+     "shape": [
+      128,
+      128,
+      3,
+      3
+     ],
+     "fan_in": 1152,
+     "kept": 50154,
+     "change": 0.7095535544197228,
+     "signs_changed": 0.20500857359333255,
+     "magnitude_correlation": 0.593078768109749,
+     "magnitude_over_pool_0": 1.0055712908603942,
+     "magnitude_over_pool_1000": 1.011378188127333
+    },
+    {
+     "shape": [
+      256,
+      128,
+      3,
+      3
+     ],
+     "fan_in": 1152,
+     "kept": 84717,
+     "change": 0.4745364859912253,
+     "signs_changed": 0.14581488957352126,
+     "magnitude_correlation": 0.7628671518711161,
+     "magnitude_over_pool_0": 1.0085077982535462,
+     "magnitude_over_pool_1000": 1.0093540641243361
+    },
+    {
+     "shape": [
+      256,
+      256,
+      3,
+      3
+     ],
+     "fan_in": 2304,
+     "kept": 120146,
+     "change": 0.5025806454363847,
+     "signs_changed": 0.15313868127112013,
+     "magnitude_correlation": 0.7387990731822712,
+     "magnitude_over_pool_0": 1.0061644051118825,
+     "magnitude_over_pool_1000": 1.011512522106741
+    },
+    {
+     "shape": [
+      256,
+      256,
+      3,
+      3
+     ],
+     "fan_in": 2304,
+     "kept": 101256,
+     "change": 0.45883886900836296,
+     "signs_changed": 0.14354704906375917,
+     "magnitude_correlation": 0.7734740868552804,
+     "magnitude_over_pool_0": 1.0085620673877649,
+     "magnitude_over_pool_1000": 1.0108570491903497
+    },
+    {
+     "shape": [
+      512,
+      256,
+      3,
+      3
+     ],
+     "fan_in": 2304,
+     "kept": 127199,
+     "change": 0.2792078141873706,
+     "signs_changed": 0.08700540098585681,
+     "magnitude_correlation": 0.904543228170052,
+     "magnitude_over_pool_0": 1.0176767988500182,
+     "magnitude_over_pool_1000": 1.0198486960968476
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 88615,
+     "change": 0.29061270383865234,
+     "signs_changed": 0.0900750437284884,
+     "magnitude_correlation": 0.8962074396867736,
+     "magnitude_over_pool_0": 1.0234137735949058,
+     "magnitude_over_pool_1000": 1.0315343086929434
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 44653,
+     "change": 0.2501406429572965,
+     "signs_changed": 0.07544845811031733,
+     "magnitude_correlation": 0.9218440700036575,
+     "magnitude_over_pool_0": 1.0396815608431613,
+     "magnitude_over_pool_1000": 1.046869703356051
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 26805,
+     "change": 0.23108012313317994,
+     "signs_changed": 0.06912889386308524,
+     "magnitude_correlation": 0.9335464789423519,
+     "magnitude_over_pool_0": 1.0868240628404797,
+     "magnitude_over_pool_1000": 1.1115287866900776
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 23241,
+     "change": 0.24210259755562202,
+     "signs_changed": 0.06729486683017082,
+     "magnitude_correlation": 0.9263882986282275,
+     "magnitude_over_pool_0": 1.1067491824588782,
+     "magnitude_over_pool_1000": 1.1468530268313404
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 17924,
+     "change": 0.2923299831920243,
+     "signs_changed": 0.07537380049096185,
+     "magnitude_correlation": 0.896512438803448,
+     "magnitude_over_pool_0": 1.100774152257924,
+     "magnitude_over_pool_1000": 1.1568927781974077
+    },
+    {
+     "shape": [
+      10,
+      512
+     ],
+     "fan_in": 512,
+     "kept": 4481,
+     "change": 0.8756871207966977,
+     "signs_changed": 0.20263334077214906,
+     "magnitude_correlation": 0.5919054877079423,
+     "magnitude_over_pool_0": 1.0333697420143813,
+     "magnitude_over_pool_1000": 1.038226927256373
+    }
+   ],
+   "results_file": "pruning_vgg16_imp95_rewind1000_seed1.json",
+   "theta_1000": "rebuilt from the configuration",
+   "device": "NVIDIA GeForce RTX 5070 Laptop GPU"
+  },
+  "VGG-16 seed 2": {
+   "kept": 735779,
+   "change": 0.5380995589310075,
+   "signs_changed": 0.12629063890108308,
+   "magnitude_correlation": 0.8029012311647509,
+   "magnitude_over_pool_0": 1.0177577381682845,
+   "magnitude_over_pool_1000": 1.02535634688392,
+   "layers": [
+    {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "fan_in": 27,
+     "kept": 1342,
+     "change": 0.45207546327015447,
+     "signs_changed": 0.12593144560357675,
+     "magnitude_correlation": 0.8127821970490048,
+     "magnitude_over_pool_0": 1.0380215407090314,
+     "magnitude_over_pool_1000": 1.0662554613779762
+    },
+    {
+     "shape": [
+      64,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 15181,
+     "change": 1.0033283983719494,
+     "signs_changed": 0.2349647585798037,
+     "magnitude_correlation": 0.4363451905667912,
+     "magnitude_over_pool_0": 1.0042957387966303,
+     "magnitude_over_pool_1000": 1.0625174485733506
+    },
+    {
+     "shape": [
+      128,
+      64,
+      3,
+      3
+     ],
+     "fan_in": 576,
+     "kept": 29969,
+     "change": 0.6301299377335963,
+     "signs_changed": 0.1812873302412493,
+     "magnitude_correlation": 0.6516732113372091,
+     "magnitude_over_pool_0": 1.0072297058945048,
+     "magnitude_over_pool_1000": 1.016339461413713
+    },
+    {
+     "shape": [
+      128,
+      128,
+      3,
+      3
+     ],
+     "fan_in": 1152,
+     "kept": 50963,
+     "change": 0.6955935078163389,
+     "signs_changed": 0.19873241371190864,
+     "magnitude_correlation": 0.6005680977962051,
+     "magnitude_over_pool_0": 1.0038482634740318,
+     "magnitude_over_pool_1000": 1.0087124063777513
+    },
+    {
+     "shape": [
+      256,
+      128,
+      3,
+      3
+     ],
+     "fan_in": 1152,
+     "kept": 86859,
+     "change": 0.4739598390135321,
+     "signs_changed": 0.1466284437997214,
+     "magnitude_correlation": 0.7625563682308965,
+     "magnitude_over_pool_0": 1.0099981423521074,
+     "magnitude_over_pool_1000": 1.0104749894584835
+    },
+    {
+     "shape": [
+      256,
+      256,
+      3,
+      3
+     ],
+     "fan_in": 2304,
+     "kept": 122630,
+     "change": 0.48913490540626925,
+     "signs_changed": 0.1511946505749001,
+     "magnitude_correlation": 0.7505929692848029,
+     "magnitude_over_pool_0": 1.0080712555396973,
+     "magnitude_over_pool_1000": 1.0101413874173804
+    },
+    {
+     "shape": [
+      256,
+      256,
+      3,
+      3
+     ],
+     "fan_in": 2304,
+     "kept": 103481,
+     "change": 0.4513706739284713,
+     "signs_changed": 0.14105004783486824,
+     "magnitude_correlation": 0.77809003674986,
+     "magnitude_over_pool_0": 1.0108198817256155,
+     "magnitude_over_pool_1000": 1.011012558349101
+    },
+    {
+     "shape": [
+      512,
+      256,
+      3,
+      3
+     ],
+     "fan_in": 2304,
+     "kept": 125305,
+     "change": 0.2790756792787406,
+     "signs_changed": 0.08899086229599777,
+     "magnitude_correlation": 0.9047693679028407,
+     "magnitude_over_pool_0": 1.0155229267258694,
+     "magnitude_over_pool_1000": 1.0195748078399327
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 83751,
+     "change": 0.28940919888873706,
+     "signs_changed": 0.09060190326085658,
+     "magnitude_correlation": 0.8981339975087772,
+     "magnitude_over_pool_0": 1.0228674513702583,
+     "magnitude_over_pool_1000": 1.031559674208957
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 42816,
+     "change": 0.245882637422509,
+     "signs_changed": 0.07487855007473841,
+     "magnitude_correlation": 0.9257899134767146,
+     "magnitude_over_pool_0": 1.0418913512268686,
+     "magnitude_over_pool_1000": 1.0506054277778338
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 26918,
+     "change": 0.2331033273421374,
+     "signs_changed": 0.0679842484582807,
+     "magnitude_correlation": 0.9318922640924133,
+     "magnitude_over_pool_0": 1.0829530489801473,
+     "magnitude_over_pool_1000": 1.1054146063666723
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 23627,
+     "change": 0.24380240816847762,
+     "signs_changed": 0.07047022474287891,
+     "magnitude_correlation": 0.9271451518778862,
+     "magnitude_over_pool_0": 1.1048771814566674,
+     "magnitude_over_pool_1000": 1.1400060100616813
+    },
+    {
+     "shape": [
+      512,
+      512,
+      3,
+      3
+     ],
+     "fan_in": 4608,
+     "kept": 18488,
+     "change": 0.29974632480776237,
+     "signs_changed": 0.0764820424058849,
+     "magnitude_correlation": 0.8917473891979912,
+     "magnitude_over_pool_0": 1.103165250005808,
+     "magnitude_over_pool_1000": 1.1609515060012552
+    },
+    {
+     "shape": [
+      10,
+      512
+     ],
+     "fan_in": 512,
+     "kept": 4449,
+     "change": 0.9219534858212806,
+     "signs_changed": 0.20184311081141829,
+     "magnitude_correlation": 0.5397273027903408,
+     "magnitude_over_pool_0": 1.0263544909588747,
+     "magnitude_over_pool_1000": 1.0322907070380754
+    }
+   ],
+   "results_file": "pruning_vgg16_imp95_rewind1000_seed2.json",
+   "theta_1000": "rebuilt from the configuration",
+   "device": "NVIDIA GeForce RTX 5070 Laptop GPU"
+  }
+ },
+ "transplant": [
+  {
+   "mode": "transplant",
+   "seed": 0,
+   "accuracy": 0.8527,
+   "loss": 0.4419367553710937,
+   "seconds": 852,
+   "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+   "results_file": "pruning_cifar_imp95.json",
+   "stored": {
+    "real": 0.8753,
+    "sign_rule_mean": 0.8540125,
+    "matched_mean": 0.8455524999999999
+   }
+  },
+  {
+   "mode": "transplant",
+   "seed": 1,
+   "accuracy": 0.8559,
+   "loss": 0.43703092041015623,
+   "seconds": 865,
+   "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+   "results_file": "pruning_cifar_imp95_seed1.json",
+   "stored": {
+    "real": 0.8812,
+    "sign_rule_mean": 0.8538500000000001,
+    "matched_mean": 0.8465400000000001
+   }
+  },
+  {
+   "mode": "transplant",
+   "seed": 2,
+   "accuracy": 0.8482,
+   "loss": 0.4579498779296875,
+   "seconds": 858,
+   "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+   "results_file": "pruning_cifar_imp95_seed2.json",
+   "stored": {
+    "real": 0.8814,
+    "sign_rule_mean": 0.8544474999999998,
+    "matched_mean": 0.846095
+   }
+  },
+  {
+   "mode": "real",
+   "seed": 0,
+   "accuracy": 0.8753,
+   "loss": 0.37995875244140626,
+   "seconds": 853,
+   "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+   "results_file": "pruning_cifar_imp95.json",
+   "stored": {
+    "real": 0.8753,
+    "sign_rule_mean": 0.8540125,
+    "matched_mean": 0.8455524999999999
+   }
+  }
+ ]
+}

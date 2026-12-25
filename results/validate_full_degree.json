@@ -1,0 +1,155 @@
+{
+  "config": {
+    "supplement": "<reservoir-scorer>",
+    "n_nulls": 200,
+    "n_draws": 50,
+    "families": [
+      "degree_preserving",
+      "annealed"
+    ],
+    "full": true,
+    "out": "results/validate_full_degree.json"
+  },
+  "families": {
+    "degree_preserving": {
+      "per_graph": [
+        {
+          "graph": "100206_repeated10_scale33",
+          "z_naive": 2.0632540638755157,
+          "z_wiring": 1.0622318842620264,
+          "delta_omega": 1.0010221796134895,
+          "z_mc_se": 0.15400367712358962,
+          "z_draw_sd": 1.088970444217538,
+          "p_naive": 0.04477611940298507,
+          "p_wiring": 4.999750012499375e-05,
+          "p_placement": 0.29411764705882354,
+          "p_placement_at_floor": false
+        },
+        {
+          "graph": "100307_repeated10_scale33",
+          "z_naive": 2.9726969285859988,
+          "z_wiring": 1.1259647033536984,
+          "delta_omega": 1.8467322252323002,
+          "z_mc_se": 0.1500349468912667,
+          "z_draw_sd": 1.060907283617782,
+          "p_naive": 0.024875621890547265,
+          "p_wiring": 4.999750012499375e-05,
+          "p_placement": 0.13725490196078433,
+          "p_placement_at_floor": false
+        },
+        {
+          "graph": "100408_repeated10_scale33",
+          "z_naive": 1.455268773216067,
+          "z_wiring": 0.9116688127846068,
+          "delta_omega": 0.5435999604314603,
+          "z_mc_se": 0.140086638659777,
+          "z_draw_sd": 0.9905621214995788,
+          "p_naive": 0.09950248756218906,
+          "p_wiring": 4.999750012499375e-05,
+          "p_placement": 0.5098039215686274,
+          "p_placement_at_floor": false
+        },
+        {
+          "graph": "100610_repeated10_scale33",
+          "z_naive": 0.9242272347898165,
+          "z_wiring": 1.244328699951147,
+          "delta_omega": -0.32010146516133053,
+          "z_mc_se": 0.1471359538648992,
+          "z_draw_sd": 1.0404083073422123,
+          "p_naive": 0.30845771144278605,
+          "p_wiring": 4.999750012499375e-05,
+          "p_placement": 0.7450980392156863,
+          "p_placement_at_floor": false
+        },
+        {
+          "graph": "101006_repeated10_scale33",
+          "z_naive": 1.4829905153739045,
+          "z_wiring": 0.9589898829411888,
+          "delta_omega": 0.5240006324327157,
+          "z_mc_se": 0.15569908105009567,
+          "z_draw_sd": 1.1009587603503652,
+          "p_naive": 0.13432835820895522,
+          "p_wiring": 4.999750012499375e-05,
+          "p_placement": 0.5686274509803921,
+          "p_placement_at_floor": false
+        }
+      ],
+      "mean_z_naive": 1.7796875031682604,
+      "mean_z_wiring": 1.0606367966585333,
+      "sd_z_naive": 0.7792256363164428,
+      "sd_z_wiring": 0.1327935901320369,
+      "share_placement": 0.40403200293852065,
+      "n_graphs_placement_significant": 0
+    },
+    "annealed": {
+      "per_graph": [
+        {
+          "graph": "100206_repeated10_scale33",
+          "z_naive": 2.9106175824945715,
+          "z_wiring": 0.6416204969360233,
+          "delta_omega": 2.2689970855585484,
+          "z_mc_se": 0.10025915379944353,
+          "z_draw_sd": 0.7089392752761153,
+          "p_naive": 0.024875621890547265,
+          "p_wiring": 9.99950002499875e-05,
+          "p_placement": 0.0196078431372549,
+          "p_placement_at_floor": true
+        },
+        {
+          "graph": "100307_repeated10_scale33",
+          "z_naive": 5.434928827635742,
+          "z_wiring": 1.0818681259304916,
+          "delta_omega": 4.3530607017052505,
+          "z_mc_se": 0.14154534756289675,
+          "z_draw_sd": 1.0008767510713106,
+          "p_naive": 0.004975124378109453,
+          "p_wiring": 4.999750012499375e-05,
+          "p_placement": 0.0196078431372549,
+          "p_placement_at_floor": true
+        },
+        {
+          "graph": "100408_repeated10_scale33",
+          "z_naive": 3.606501332233109,
+          "z_wiring": 0.9007744011733527,
+          "delta_omega": 2.7057269310597567,
+          "z_mc_se": 0.12983606601546674,
+          "z_draw_sd": 0.9180796272212078,
+          "p_naive": 0.024875621890547265,
+          "p_wiring": 4.999750012499375e-05,
+          "p_placement": 0.0196078431372549,
+          "p_placement_at_floor": true
+        },
+        {
+          "graph": "100610_repeated10_scale33",
+          "z_naive": 2.405120906091061,
+          "z_wiring": 0.5671677781746249,
+          "delta_omega": 1.8379531279164358,
+          "z_mc_se": 0.11213028679784622,
+          "z_draw_sd": 0.7928808617114946,
+          "p_naive": 0.04477611940298507,
+          "p_wiring": 0.00039998000099995,
+          "p_placement": 0.058823529411764705,
+          "p_placement_at_floor": false
+        },
+        {
+          "graph": "101006_repeated10_scale33",
+          "z_naive": 2.5022831798714824,
+          "z_wiring": 0.6394392689693287,
+          "delta_omega": 1.8628439109021535,
+          "z_mc_se": 0.12247212490771273,
+          "z_draw_sd": 0.8660087002856954,
+          "p_naive": 0.03980099502487562,
+          "p_wiring": 0.00014999250037498125,
+          "p_placement": 0.0392156862745098,
+          "p_placement_at_floor": false
+        }
+      ],
+      "mean_z_naive": 3.3718903656651933,
+      "mean_z_wiring": 0.7661740142367643,
+      "sd_z_naive": 1.2464752732452247,
+      "sd_z_wiring": 0.21734695341962965,
+      "share_placement": 0.7727761192835769,
+      "n_graphs_placement_significant": 4
+    }
+  }
+}

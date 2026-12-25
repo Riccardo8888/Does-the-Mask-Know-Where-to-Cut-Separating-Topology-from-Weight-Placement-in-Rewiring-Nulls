@@ -1,0 +1,1764 @@
+{
+  "subsamples": 1000,
+  "seed": 0,
+  "alpha": 0.05,
+  "budget": {
+    "LeNet IMP 90%": {
+      "rows": 12,
+      "K_full": 50,
+      "n_full": 100,
+      "by_K": {
+        "10": {
+          "decision_agreement_mean": 0.3333333333333333,
+          "decision_agreement_min": 0.0,
+          "significant_rows_kept_mean": 0.0,
+          "significant_rows_kept_min": 0.0,
+          "z_wiring_sd_over_corollary1_median": 0.9947773424356254,
+          "delta_omega_sign_kept_mean": 0.99975
+        },
+        "20": {
+          "decision_agreement_mean": 0.9725833333333332,
+          "decision_agreement_min": 0.872,
+          "significant_rows_kept_mean": 0.990875,
+          "significant_rows_kept_min": 0.959,
+          "z_wiring_sd_over_corollary1_median": 0.9866581191217489,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "30": {
+          "decision_agreement_mean": 0.9936666666666666,
+          "decision_agreement_min": 0.974,
+          "significant_rows_kept_mean": 0.99625,
+          "significant_rows_kept_min": 0.983,
+          "z_wiring_sd_over_corollary1_median": 0.9965177842253937,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "40": {
+          "decision_agreement_mean": 0.9953333333333333,
+          "decision_agreement_min": 0.969,
+          "significant_rows_kept_mean": 1.0,
+          "significant_rows_kept_min": 1.0,
+          "z_wiring_sd_over_corollary1_median": 0.9899880743093776,
+          "delta_omega_sign_kept_mean": 1.0
+        }
+      },
+      "by_n": {
+        "10": {
+          "median_abs_change_z_wiring": 0.41668933865857405,
+          "median_abs_change_z_naive": 0.8675318492237927,
+          "share_with_wiring_within_2se_mean": 0.00025
+        },
+        "20": {
+          "median_abs_change_z_wiring": 0.2622338352024849,
+          "median_abs_change_z_naive": 0.49680155629595046,
+          "share_with_wiring_within_2se_mean": 0.0
+        },
+        "25": {
+          "median_abs_change_z_wiring": 0.2186071636015926,
+          "median_abs_change_z_naive": 0.4738116301229327,
+          "share_with_wiring_within_2se_mean": 0.0
+        },
+        "30": {
+          "median_abs_change_z_wiring": 0.19425059882824525,
+          "median_abs_change_z_naive": 0.4004027362465683,
+          "share_with_wiring_within_2se_mean": 0.0
+        },
+        "50": {
+          "median_abs_change_z_wiring": 0.12529416850519204,
+          "median_abs_change_z_naive": 0.25009982146751475,
+          "share_with_wiring_within_2se_mean": 0.0
+        }
+      },
+      "significant_at_full": 8,
+      "share_with_wiring_within_2se_full": 0.0
+    },
+    "LeNet IMP 95-99%": {
+      "rows": 36,
+      "K_full": 50,
+      "n_full": 100,
+      "by_K": {
+        "10": {
+          "decision_agreement_mean": 0.0,
+          "decision_agreement_min": 0.0,
+          "significant_rows_kept_mean": 0.0,
+          "significant_rows_kept_min": 0.0,
+          "z_wiring_sd_over_corollary1_median": 0.9806877134577032,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "20": {
+          "decision_agreement_mean": 0.9956944444444444,
+          "decision_agreement_min": 0.93,
+          "significant_rows_kept_mean": 0.9956944444444444,
+          "significant_rows_kept_min": 0.93,
+          "z_wiring_sd_over_corollary1_median": 0.9977930648659188,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "30": {
+          "decision_agreement_mean": 0.9972222222222222,
+          "decision_agreement_min": 0.948,
+          "significant_rows_kept_mean": 0.9972222222222222,
+          "significant_rows_kept_min": 0.948,
+          "z_wiring_sd_over_corollary1_median": 0.9951446415441914,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "40": {
+          "decision_agreement_mean": 1.0,
+          "decision_agreement_min": 1.0,
+          "significant_rows_kept_mean": 1.0,
+          "significant_rows_kept_min": 1.0,
+          "z_wiring_sd_over_corollary1_median": 0.9892430276816859,
+          "delta_omega_sign_kept_mean": 1.0
+        }
+      },
+      "by_n": {
+        "10": {
+          "median_abs_change_z_wiring": 1.33318357115086,
+          "median_abs_change_z_naive": 1.8788367107031552,
+          "share_with_wiring_within_2se_mean": 0.0
+        },
+        "20": {
+          "median_abs_change_z_wiring": 0.7765581672739796,
+          "median_abs_change_z_naive": 1.1100614817449448,
+          "share_with_wiring_within_2se_mean": 0.0
+        },
+        "25": {
+          "median_abs_change_z_wiring": 0.709198001660885,
+          "median_abs_change_z_naive": 0.9985629957910613,
+          "share_with_wiring_within_2se_mean": 0.0
+        },
+        "30": {
+          "median_abs_change_z_wiring": 0.6202373445537672,
+          "median_abs_change_z_naive": 0.8395323966221682,
+          "share_with_wiring_within_2se_mean": 0.0
+        },
+        "50": {
+          "median_abs_change_z_wiring": 0.40370403324543824,
+          "median_abs_change_z_naive": 0.550491082679899,
+          "share_with_wiring_within_2se_mean": 0.0
+        }
+      },
+      "significant_at_full": 36,
+      "share_with_wiring_within_2se_full": 0.0
+    },
+    "LeNet initialization-time methods": {
+      "rows": 192,
+      "K_full": 50,
+      "n_full": 100,
+      "by_K": {
+        "10": {
+          "decision_agreement_mean": 0.875,
+          "decision_agreement_min": 0.0,
+          "significant_rows_kept_mean": 0.0,
+          "significant_rows_kept_min": 0.0,
+          "z_wiring_sd_over_corollary1_median": 0.9913191274180256,
+          "delta_omega_sign_kept_mean": 0.92590625
+        },
+        "20": {
+          "decision_agreement_mean": 0.9536302083333333,
+          "decision_agreement_min": 0.499,
+          "significant_rows_kept_mean": 0.7627499999999999,
+          "significant_rows_kept_min": 0.499,
+          "z_wiring_sd_over_corollary1_median": 0.9885407510276216,
+          "delta_omega_sign_kept_mean": 0.9602812500000001
+        },
+        "30": {
+          "decision_agreement_mean": 0.9556041666666667,
+          "decision_agreement_min": 0.327,
+          "significant_rows_kept_mean": 0.6896249999999999,
+          "significant_rows_kept_min": 0.327,
+          "z_wiring_sd_over_corollary1_median": 0.986368314434613,
+          "delta_omega_sign_kept_mean": 0.9749479166666667
+        },
+        "40": {
+          "decision_agreement_mean": 0.9808697916666667,
+          "decision_agreement_min": 0.389,
+          "significant_rows_kept_mean": 0.9474583333333334,
+          "significant_rows_kept_min": 0.655,
+          "z_wiring_sd_over_corollary1_median": 0.9909705356609814,
+          "delta_omega_sign_kept_mean": 0.9862500000000001
+        }
+      },
+      "by_n": {
+        "10": {
+          "median_abs_change_z_wiring": 0.35928699415441495,
+          "median_abs_change_z_naive": 0.406934113532545,
+          "share_with_wiring_within_2se_mean": 0.31896875
+        },
+        "20": {
+          "median_abs_change_z_wiring": 0.2219325565182409,
+          "median_abs_change_z_naive": 0.2524469948330007,
+          "share_with_wiring_within_2se_mean": 0.29355729166666666
+        },
+        "25": {
+          "median_abs_change_z_wiring": 0.1923036081276694,
+          "median_abs_change_z_naive": 0.21487423018960278,
+          "share_with_wiring_within_2se_mean": 0.28465625
+        },
+        "30": {
+          "median_abs_change_z_wiring": 0.17252084337007245,
+          "median_abs_change_z_naive": 0.18971321339559144,
+          "share_with_wiring_within_2se_mean": 0.27689583333333334
+        },
+        "50": {
+          "median_abs_change_z_wiring": 0.11193482116895886,
+          "median_abs_change_z_naive": 0.125990050320333,
+          "share_with_wiring_within_2se_mean": 0.25354166666666667
+        }
+      },
+      "significant_at_full": 24,
+      "share_with_wiring_within_2se_full": 0.22916666666666666
+    },
+    "LeNet random (control)": {
+      "rows": 48,
+      "K_full": 50,
+      "n_full": 100,
+      "by_K": {
+        "10": {
+          "decision_agreement_mean": 0.9583333333333334,
+          "decision_agreement_min": 0.0,
+          "significant_rows_kept_mean": 0.0,
+          "significant_rows_kept_min": 0.0,
+          "z_wiring_sd_over_corollary1_median": 0.9953365152470324,
+          "delta_omega_sign_kept_mean": 0.8389375
+        },
+        "20": {
+          "decision_agreement_mean": 0.9804375000000002,
+          "decision_agreement_min": 0.76,
+          "significant_rows_kept_mean": 1.0,
+          "significant_rows_kept_min": 1.0,
+          "z_wiring_sd_over_corollary1_median": 0.9843488695676554,
+          "delta_omega_sign_kept_mean": 0.8735416666666667
+        },
+        "30": {
+          "decision_agreement_mean": 0.9927708333333333,
+          "decision_agreement_min": 0.872,
+          "significant_rows_kept_mean": 1.0,
+          "significant_rows_kept_min": 1.0,
+          "z_wiring_sd_over_corollary1_median": 0.9898833560938889,
+          "delta_omega_sign_kept_mean": 0.8942916666666667
+        },
+        "40": {
+          "decision_agreement_mean": 0.9851666666666666,
+          "decision_agreement_min": 0.741,
+          "significant_rows_kept_mean": 1.0,
+          "significant_rows_kept_min": 1.0,
+          "z_wiring_sd_over_corollary1_median": 0.98793915316085,
+          "delta_omega_sign_kept_mean": 0.9133749999999999
+        }
+      },
+      "by_n": {
+        "10": {
+          "median_abs_change_z_wiring": 0.2342807021776989,
+          "median_abs_change_z_naive": 0.26062447791106325,
+          "share_with_wiring_within_2se_mean": 0.7198541666666666
+        },
+        "20": {
+          "median_abs_change_z_wiring": 0.1500198898624709,
+          "median_abs_change_z_naive": 0.1561001766208783,
+          "share_with_wiring_within_2se_mean": 0.6768541666666666
+        },
+        "25": {
+          "median_abs_change_z_wiring": 0.12036253526672806,
+          "median_abs_change_z_naive": 0.13045753511125405,
+          "share_with_wiring_within_2se_mean": 0.6691666666666668
+        },
+        "30": {
+          "median_abs_change_z_wiring": 0.10508632696227095,
+          "median_abs_change_z_naive": 0.11134498190360591,
+          "share_with_wiring_within_2se_mean": 0.6655625000000001
+        },
+        "50": {
+          "median_abs_change_z_wiring": 0.06910323584556231,
+          "median_abs_change_z_naive": 0.07143016610312647,
+          "share_with_wiring_within_2se_mean": 0.6493749999999999
+        }
+      },
+      "significant_at_full": 2,
+      "share_with_wiring_within_2se_full": 0.6041666666666666
+    },
+    "ResNet-20 learning-rate rewinding": {
+      "rows": 6,
+      "K_full": 40,
+      "n_full": 40,
+      "by_K": {
+        "10": {
+          "decision_agreement_mean": 0.0,
+          "decision_agreement_min": 0.0,
+          "significant_rows_kept_mean": 0.0,
+          "significant_rows_kept_min": 0.0,
+          "z_wiring_sd_over_corollary1_median": 0.9896019548468127,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "20": {
+          "decision_agreement_mean": 1.0,
+          "decision_agreement_min": 1.0,
+          "significant_rows_kept_mean": 1.0,
+          "significant_rows_kept_min": 1.0,
+          "z_wiring_sd_over_corollary1_median": 0.9865519690649002,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "30": {
+          "decision_agreement_mean": 1.0,
+          "decision_agreement_min": 1.0,
+          "significant_rows_kept_mean": 1.0,
+          "significant_rows_kept_min": 1.0,
+          "z_wiring_sd_over_corollary1_median": 0.9702440950329154,
+          "delta_omega_sign_kept_mean": 1.0
+        }
+      },
+      "by_n": {
+        "10": {
+          "median_abs_change_z_wiring": 0.2068792003485378,
+          "median_abs_change_z_naive": 2.3765249472717676,
+          "share_with_wiring_within_2se_mean": 0.9418333333333333
+        },
+        "20": {
+          "median_abs_change_z_wiring": 0.11247608983061258,
+          "median_abs_change_z_naive": 1.3002414487261111,
+          "share_with_wiring_within_2se_mean": 0.9700000000000001
+        },
+        "25": {
+          "median_abs_change_z_wiring": 0.08618396463192726,
+          "median_abs_change_z_naive": 0.9580784564272586,
+          "share_with_wiring_within_2se_mean": 0.9763333333333333
+        },
+        "30": {
+          "median_abs_change_z_wiring": 0.06148042971966148,
+          "median_abs_change_z_naive": 0.727147750697644,
+          "share_with_wiring_within_2se_mean": 0.9916666666666667
+        }
+      },
+      "significant_at_full": 6,
+      "share_with_wiring_within_2se_full": 1.0
+    },
+    "ResNet-20 rewind 0": {
+      "rows": 6,
+      "K_full": 40,
+      "n_full": 40,
+      "by_K": {
+        "10": {
+          "decision_agreement_mean": 1.0,
+          "decision_agreement_min": 1.0,
+          "significant_rows_kept_mean": null,
+          "significant_rows_kept_min": null,
+          "z_wiring_sd_over_corollary1_median": 0.9898035560536996,
+          "delta_omega_sign_kept_mean": 0.8535
+        },
+        "20": {
+          "decision_agreement_mean": 0.9944999999999999,
+          "decision_agreement_min": 0.967,
+          "significant_rows_kept_mean": null,
+          "significant_rows_kept_min": null,
+          "z_wiring_sd_over_corollary1_median": 0.9968065671409857,
+          "delta_omega_sign_kept_mean": 0.8991666666666666
+        },
+        "30": {
+          "decision_agreement_mean": 0.9996666666666667,
+          "decision_agreement_min": 0.998,
+          "significant_rows_kept_mean": null,
+          "significant_rows_kept_min": null,
+          "z_wiring_sd_over_corollary1_median": 0.9847944102402311,
+          "delta_omega_sign_kept_mean": 0.9405
+        }
+      },
+      "by_n": {
+        "10": {
+          "median_abs_change_z_wiring": 0.27087771892001383,
+          "median_abs_change_z_naive": 0.3186963160246435,
+          "share_with_wiring_within_2se_mean": 0.082
+        },
+        "20": {
+          "median_abs_change_z_wiring": 0.15851198878457434,
+          "median_abs_change_z_naive": 0.1814018041621417,
+          "share_with_wiring_within_2se_mean": 0.0
+        },
+        "25": {
+          "median_abs_change_z_wiring": 0.11658681942745303,
+          "median_abs_change_z_naive": 0.13323354506534169,
+          "share_with_wiring_within_2se_mean": 0.0
+        },
+        "30": {
+          "median_abs_change_z_wiring": 0.08491881498506654,
+          "median_abs_change_z_naive": 0.09690384201988433,
+          "share_with_wiring_within_2se_mean": 0.0
+        }
+      },
+      "significant_at_full": 0,
+      "share_with_wiring_within_2se_full": 0.0
+    },
+    "ResNet-20 rewind 1000": {
+      "rows": 18,
+      "K_full": 40,
+      "n_full": 40,
+      "by_K": {
+        "10": {
+          "decision_agreement_mean": 0.0,
+          "decision_agreement_min": 0.0,
+          "significant_rows_kept_mean": 0.0,
+          "significant_rows_kept_min": 0.0,
+          "z_wiring_sd_over_corollary1_median": 0.9828975884454889,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "20": {
+          "decision_agreement_mean": 0.9962777777777778,
+          "decision_agreement_min": 0.933,
+          "significant_rows_kept_mean": 0.9962777777777778,
+          "significant_rows_kept_min": 0.933,
+          "z_wiring_sd_over_corollary1_median": 0.973108087371365,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "30": {
+          "decision_agreement_mean": 0.9981111111111112,
+          "decision_agreement_min": 0.966,
+          "significant_rows_kept_mean": 0.9981111111111112,
+          "significant_rows_kept_min": 0.966,
+          "z_wiring_sd_over_corollary1_median": 0.9894176729525394,
+          "delta_omega_sign_kept_mean": 1.0
+        }
+      },
+      "by_n": {
+        "10": {
+          "median_abs_change_z_wiring": 0.3688320173394656,
+          "median_abs_change_z_naive": 1.6984012961932682,
+          "share_with_wiring_within_2se_mean": 0.04677777777777778
+        },
+        "20": {
+          "median_abs_change_z_wiring": 0.2045494217224595,
+          "median_abs_change_z_naive": 0.9073408355090598,
+          "share_with_wiring_within_2se_mean": 5.555555555555556e-05
+        },
+        "25": {
+          "median_abs_change_z_wiring": 0.1581414735461225,
+          "median_abs_change_z_naive": 0.6859906754460519,
+          "share_with_wiring_within_2se_mean": 0.0
+        },
+        "30": {
+          "median_abs_change_z_wiring": 0.11562910701068074,
+          "median_abs_change_z_naive": 0.5023532726309434,
+          "share_with_wiring_within_2se_mean": 0.0
+        }
+      },
+      "significant_at_full": 18,
+      "share_with_wiring_within_2se_full": 0.0
+    },
+    "VGG-16 learning-rate rewinding": {
+      "rows": 6,
+      "K_full": 40,
+      "n_full": 40,
+      "by_K": {
+        "10": {
+          "decision_agreement_mean": 0.0,
+          "decision_agreement_min": 0.0,
+          "significant_rows_kept_mean": 0.0,
+          "significant_rows_kept_min": 0.0,
+          "z_wiring_sd_over_corollary1_median": 0.9946845829341202,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "20": {
+          "decision_agreement_mean": 1.0,
+          "decision_agreement_min": 1.0,
+          "significant_rows_kept_mean": 1.0,
+          "significant_rows_kept_min": 1.0,
+          "z_wiring_sd_over_corollary1_median": 0.9897541255903621,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "30": {
+          "decision_agreement_mean": 1.0,
+          "decision_agreement_min": 1.0,
+          "significant_rows_kept_mean": 1.0,
+          "significant_rows_kept_min": 1.0,
+          "z_wiring_sd_over_corollary1_median": 0.9887934743092299,
+          "delta_omega_sign_kept_mean": 1.0
+        }
+      },
+      "by_n": {
+        "10": {
+          "median_abs_change_z_wiring": 0.19823875807880467,
+          "median_abs_change_z_naive": 1.2292263448864684,
+          "share_with_wiring_within_2se_mean": 0.9619999999999999
+        },
+        "20": {
+          "median_abs_change_z_wiring": 0.10948883689795114,
+          "median_abs_change_z_naive": 0.6944480799792352,
+          "share_with_wiring_within_2se_mean": 0.993
+        },
+        "25": {
+          "median_abs_change_z_wiring": 0.08513049263879108,
+          "median_abs_change_z_naive": 0.5244770072604683,
+          "share_with_wiring_within_2se_mean": 0.9973333333333333
+        },
+        "30": {
+          "median_abs_change_z_wiring": 0.06450037553013477,
+          "median_abs_change_z_naive": 0.39615735056207146,
+          "share_with_wiring_within_2se_mean": 0.9991666666666666
+        }
+      },
+      "significant_at_full": 6,
+      "share_with_wiring_within_2se_full": 1.0
+    },
+    "VGG-16 rewind 1000": {
+      "rows": 6,
+      "K_full": 40,
+      "n_full": 40,
+      "by_K": {
+        "10": {
+          "decision_agreement_mean": 0.0,
+          "decision_agreement_min": 0.0,
+          "significant_rows_kept_mean": 0.0,
+          "significant_rows_kept_min": 0.0,
+          "z_wiring_sd_over_corollary1_median": 0.9750260116725022,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "20": {
+          "decision_agreement_mean": 1.0,
+          "decision_agreement_min": 1.0,
+          "significant_rows_kept_mean": 1.0,
+          "significant_rows_kept_min": 1.0,
+          "z_wiring_sd_over_corollary1_median": 0.9845691990381162,
+          "delta_omega_sign_kept_mean": 1.0
+        },
+        "30": {
+          "decision_agreement_mean": 1.0,
+          "decision_agreement_min": 1.0,
+          "significant_rows_kept_mean": 1.0,
+          "significant_rows_kept_min": 1.0,
+          "z_wiring_sd_over_corollary1_median": 0.9916489321622628,
+          "delta_omega_sign_kept_mean": 1.0
+        }
+      },
+      "by_n": {
+        "10": {
+          "median_abs_change_z_wiring": 0.2051069709607134,
+          "median_abs_change_z_naive": 1.0582463615923863,
+          "share_with_wiring_within_2se_mean": 0.8658333333333333
+        },
+        "20": {
+          "median_abs_change_z_wiring": 0.11118863202737224,
+          "median_abs_change_z_naive": 0.5813581451008458,
+          "share_with_wiring_within_2se_mean": 0.8355
+        },
+        "25": {
+          "median_abs_change_z_wiring": 0.08686434171323851,
+          "median_abs_change_z_naive": 0.4245551691415532,
+          "share_with_wiring_within_2se_mean": 0.8286666666666668
+        },
+        "30": {
+          "median_abs_change_z_wiring": 0.06676550107736276,
+          "median_abs_change_z_naive": 0.3365984279382168,
+          "share_with_wiring_within_2se_mean": 0.8248333333333333
+        }
+      },
+      "significant_at_full": 6,
+      "share_with_wiring_within_2se_full": 0.8333333333333334
+    }
+  },
+  "supports": {
+    "lenet imp@0.95 literal accuracy": {
+      "T_full": 30,
+      "bound_full": 17.362433603672162,
+      "share_lower_full": 0.9518341395116607,
+      "by_T": {
+        "10": {
+          "bound_median": 12.527471057358426,
+          "bound_p05": 9.17320422365224,
+          "bound_p95": 21.495430421923086,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9115036001778141
+        },
+        "15": {
+          "bound_median": 14.387334100412565,
+          "bound_p05": 11.497700121519866,
+          "bound_p95": 21.393680036091517,
+          "finite_share": 0.999,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9313572606143512
+        },
+        "20": {
+          "bound_median": 15.681577960125454,
+          "bound_p05": 13.369783182758416,
+          "bound_p95": 20.800571939129647,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9415815775391052
+        },
+        "25": {
+          "bound_median": 16.550082813301657,
+          "bound_p05": 15.020194623452612,
+          "bound_p95": 19.681261983231074,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9472255068376718
+        }
+      }
+    },
+    "lenet imp@0.95 exact accuracy": {
+      "T_full": 30,
+      "bound_full": 17.907982990511673,
+      "share_lower_full": 0.9518341395116607,
+      "by_T": {
+        "10": {
+          "bound_median": 12.983953155473651,
+          "bound_p05": 9.694647374241299,
+          "bound_p95": 22.446889212569044,
+          "finite_share": 0.999,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9123797974554972
+        },
+        "15": {
+          "bound_median": 14.817652281256528,
+          "bound_p05": 11.925008888049774,
+          "bound_p95": 21.836790268063066,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9311610307988605
+        },
+        "20": {
+          "bound_median": 16.136580193469626,
+          "bound_p05": 13.662688293737265,
+          "bound_p95": 21.25570537862014,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9413154656608798
+        },
+        "25": {
+          "bound_median": 16.97114588745707,
+          "bound_p05": 15.490365564683398,
+          "bound_p95": 20.154713474160815,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9466219470410462
+        }
+      }
+    },
+    "lenet imp@0.95 literal loss": {
+      "T_full": 30,
+      "bound_full": 15.034736714479296,
+      "share_lower_full": 0.9190346964890701,
+      "by_T": {
+        "10": {
+          "bound_median": 11.165402465150065,
+          "bound_p05": 8.54195662286553,
+          "bound_p95": 18.944195032380836,
+          "finite_share": 0.999,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8625135318450876
+        },
+        "15": {
+          "bound_median": 12.840735752162455,
+          "bound_p05": 10.541738189339828,
+          "bound_p95": 17.568149545959614,
+          "finite_share": 0.999,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8923422256420509
+        },
+        "20": {
+          "bound_median": 13.733405920894091,
+          "bound_p05": 11.994278177335932,
+          "bound_p95": 17.230931514221055,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9044589562014238
+        },
+        "25": {
+          "bound_median": 14.430404535016136,
+          "bound_p05": 13.317551333639875,
+          "bound_p95": 16.73805734640769,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.912672070996141
+        }
+      }
+    },
+    "lenet imp@0.95 exact loss": {
+      "T_full": 30,
+      "bound_full": 15.239060635769345,
+      "share_lower_full": 0.9190346964890701,
+      "by_T": {
+        "10": {
+          "bound_median": 11.578187072765814,
+          "bound_p05": 8.753930390151412,
+          "bound_p95": 20.578616876405956,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8680128490774603
+        },
+        "15": {
+          "bound_median": 12.973174351125746,
+          "bound_p05": 10.648468283775754,
+          "bound_p95": 18.436011255680345,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8916474809366044
+        },
+        "20": {
+          "bound_median": 13.903505091842213,
+          "bound_p05": 12.153094646304055,
+          "bound_p95": 17.657124494366812,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.904241550053167
+        },
+        "25": {
+          "bound_median": 14.594804350790167,
+          "bound_p05": 13.506410027447615,
+          "bound_p95": 16.893826366543653,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9123060660686872
+        }
+      }
+    },
+    "lenet imp@0.99 literal accuracy": {
+      "T_full": 30,
+      "bound_full": 18.280591105868748,
+      "share_lower_full": 0.6681209035960923,
+      "by_T": {
+        "10": {
+          "bound_median": 14.60793679294352,
+          "bound_p05": 11.076269760610122,
+          "bound_p95": 24.052545768726276,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 0.911,
+          "share_lower_median": 0.5680839057103209
+        },
+        "15": {
+          "bound_median": 15.797972703630302,
+          "bound_p05": 13.427456365764053,
+          "bound_p95": 23.337320602338934,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5993230150910039
+        },
+        "20": {
+          "bound_median": 16.62815655743762,
+          "bound_p05": 15.134500311058602,
+          "bound_p95": 22.085760629390503,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.6214312670647242
+        },
+        "25": {
+          "bound_median": 17.431348110603096,
+          "bound_p05": 16.662793245512464,
+          "bound_p95": 21.259473760279374,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.6441305963064903
+        }
+      }
+    },
+    "lenet imp@0.99 exact accuracy": {
+      "T_full": 30,
+      "bound_full": 19.136368704232154,
+      "share_lower_full": 0.6681209035960923,
+      "by_T": {
+        "10": {
+          "bound_median": 15.559208065775717,
+          "bound_p05": 11.664341529185586,
+          "bound_p95": 24.80024011953257,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 0.92,
+          "share_lower_median": 0.5789252707537158
+        },
+        "15": {
+          "bound_median": 16.46974520666883,
+          "bound_p05": 14.125571359002576,
+          "bound_p95": 24.366052064501247,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.596717047059925
+        },
+        "20": {
+          "bound_median": 17.388564285714423,
+          "bound_p05": 15.833541639521172,
+          "bound_p95": 23.41290929662372,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.6207838282554963
+        },
+        "25": {
+          "bound_median": 18.197850961364736,
+          "bound_p05": 17.455254655986995,
+          "bound_p95": 22.1095000236671,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.6424803416797145
+        }
+      }
+    },
+    "lenet imp@0.99 literal loss": {
+      "T_full": 30,
+      "bound_full": 19.65812666986001,
+      "share_lower_full": 0.6465415709028622,
+      "by_T": {
+        "10": {
+          "bound_median": 15.279129268892191,
+          "bound_p05": 12.515460527862247,
+          "bound_p95": 21.200722110471364,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 0.937,
+          "share_lower_median": 0.5265837288400042
+        },
+        "15": {
+          "bound_median": 17.037378603888506,
+          "bound_p05": 14.906801385546661,
+          "bound_p95": 22.148330513782586,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5777876261232979
+        },
+        "20": {
+          "bound_median": 18.18946673463042,
+          "bound_p05": 16.630234449581202,
+          "bound_p95": 21.8790168642372,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.6093049490501408
+        },
+        "25": {
+          "bound_median": 18.791027285442937,
+          "bound_p05": 18.105794215781614,
+          "bound_p95": 20.89968412728094,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.623151177600084
+        }
+      }
+    },
+    "lenet imp@0.99 exact loss": {
+      "T_full": 30,
+      "bound_full": 20.601202351499374,
+      "share_lower_full": 0.6465415709028622,
+      "by_T": {
+        "10": {
+          "bound_median": 16.12649537721682,
+          "bound_p05": 13.143516097029016,
+          "bound_p95": 22.655436865938317,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 0.944,
+          "share_lower_median": 0.5313123393694037
+        },
+        "15": {
+          "bound_median": 18.06558718067653,
+          "bound_p05": 15.675918830424838,
+          "bound_p95": 23.17648875402019,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5854544851349395
+        },
+        "20": {
+          "bound_median": 19.08845574351965,
+          "bound_p05": 17.495343349005715,
+          "bound_p95": 22.973418260204735,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.6101896692088455
+        },
+        "25": {
+          "bound_median": 19.798401249177083,
+          "bound_p05": 19.000969934769664,
+          "bound_p95": 22.430819890279214,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.6265456759294717
+        }
+      }
+    },
+    "lenet grasp@0.90 literal accuracy": {
+      "T_full": 30,
+      "bound_full": 8.849367395228402,
+      "share_lower_full": 0.9522979547486596,
+      "by_T": {
+        "10": {
+          "bound_median": 6.212917195948808,
+          "bound_p05": 4.893923562419339,
+          "bound_p95": 9.530417109452733,
+          "finite_share": 0.999,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9076838971817063
+        },
+        "15": {
+          "bound_median": 7.372885015847579,
+          "bound_p05": 6.068571302578614,
+          "bound_p95": 10.280674701859104,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9327123904134335
+        },
+        "20": {
+          "bound_median": 7.985208043361155,
+          "bound_p05": 6.941010673953153,
+          "bound_p95": 9.994139160230008,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9420341388575665
+        },
+        "25": {
+          "bound_median": 8.465951963653922,
+          "bound_p05": 7.735020741537183,
+          "bound_p95": 9.63740185441717,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9481012182458979
+        }
+      }
+    },
+    "lenet grasp@0.90 exact accuracy": {
+      "T_full": 30,
+      "bound_full": 8.731362393703977,
+      "share_lower_full": 0.9522979547486596,
+      "by_T": {
+        "10": {
+          "bound_median": 6.276591137914238,
+          "bound_p05": 4.8029500559121825,
+          "bound_p95": 9.95008076257129,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9117071632570757
+        },
+        "15": {
+          "bound_median": 7.246739016298584,
+          "bound_p05": 5.975230725605148,
+          "bound_p95": 9.834716541350621,
+          "finite_share": 0.999,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9322168553347097
+        },
+        "20": {
+          "bound_median": 7.878963408679983,
+          "bound_p05": 6.8762618579188315,
+          "bound_p95": 9.788861521894193,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9420375298765018
+        },
+        "25": {
+          "bound_median": 8.3355274141501,
+          "bound_p05": 7.596153588786126,
+          "bound_p95": 9.594603681133204,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9478874177502881
+        }
+      }
+    },
+    "lenet grasp@0.90 literal loss": {
+      "T_full": 30,
+      "bound_full": -0.5970290946912881,
+      "share_lower_full": 0.9641194724975967,
+      "by_T": {
+        "10": {
+          "bound_median": -0.41316486409234604,
+          "bound_p05": -0.7231477408759512,
+          "bound_p95": -0.3146664320342367,
+          "finite_share": 0.997,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9280543578090262
+        },
+        "15": {
+          "bound_median": -0.49154958396061993,
+          "bound_p05": -0.7047948197042795,
+          "bound_p95": -0.40213281069000056,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9479817662063432
+        },
+        "20": {
+          "bound_median": -0.5288740227257244,
+          "bound_p05": -0.689365984581225,
+          "bound_p95": -0.4548507737763987,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9546969328536958
+        },
+        "25": {
+          "bound_median": -0.5691203354259312,
+          "bound_p05": -0.6809131327531606,
+          "bound_p95": -0.5147503856551868,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9606535777378938
+        }
+      }
+    },
+    "lenet grasp@0.90 exact loss": {
+      "T_full": 30,
+      "bound_full": -2.082402937922361,
+      "share_lower_full": 0.9641194724975967,
+      "by_T": {
+        "10": {
+          "bound_median": -1.4344004008834028,
+          "bound_p05": -2.2885089666055047,
+          "bound_p95": -1.0903734980275177,
+          "finite_share": 0.997,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9272730984902615
+        },
+        "15": {
+          "bound_median": -1.7099486736795426,
+          "bound_p05": -2.4054484734113166,
+          "bound_p95": -1.395700667604469,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9477123086674301
+        },
+        "20": {
+          "bound_median": -1.870252628651659,
+          "bound_p05": -2.394048445760377,
+          "bound_p95": -1.5933767434247381,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9559022206583332
+        },
+        "25": {
+          "bound_median": -1.976962038671597,
+          "bound_p05": -2.31231461928942,
+          "bound_p95": -1.7871806853125203,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9603359685757706
+        }
+      }
+    },
+    "lenet snip@0.99 literal accuracy": {
+      "T_full": 30,
+      "bound_full": 8.023349300615605,
+      "share_lower_full": 0.6294625556547686,
+      "by_T": {
+        "10": {
+          "bound_median": 6.315152054102517,
+          "bound_p05": 5.055861547386906,
+          "bound_p95": 9.341546774860095,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 0.85,
+          "share_lower_median": 0.5166643290459865
+        },
+        "15": {
+          "bound_median": 6.979029552123405,
+          "bound_p05": 6.052858720783064,
+          "bound_p95": 9.180325825182345,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5619622288247046
+        },
+        "20": {
+          "bound_median": 7.418643054943276,
+          "bound_p05": 6.759908280596833,
+          "bound_p95": 9.094544232068252,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5909765915251202
+        },
+        "25": {
+          "bound_median": 7.69555010948738,
+          "bound_p05": 7.332915519069829,
+          "bound_p95": 8.8895413132858,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.6076532420294121
+        }
+      }
+    },
+    "lenet snip@0.99 exact accuracy": {
+      "T_full": 30,
+      "bound_full": 8.007537137196449,
+      "share_lower_full": 0.6294625556547686,
+      "by_T": {
+        "10": {
+          "bound_median": 6.367733486537578,
+          "bound_p05": 5.035607001956411,
+          "bound_p95": 9.397261754832536,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 0.86,
+          "share_lower_median": 0.5235576245231232
+        },
+        "15": {
+          "bound_median": 6.971401032435823,
+          "bound_p05": 6.0358167221526395,
+          "bound_p95": 9.220450728402463,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5625550355351208
+        },
+        "20": {
+          "bound_median": 7.394988033285362,
+          "bound_p05": 6.767602157296082,
+          "bound_p95": 9.111401434759687,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5901656807261295
+        },
+        "25": {
+          "bound_median": 7.692523657080752,
+          "bound_p05": 7.329767773156275,
+          "bound_p95": 8.784418337521625,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.6086887226750246
+        }
+      }
+    },
+    "lenet snip@0.99 literal loss": {
+      "T_full": 30,
+      "bound_full": 8.427557396715901,
+      "share_lower_full": 0.5865343277423994,
+      "by_T": {
+        "10": {
+          "bound_median": 6.784368968399813,
+          "bound_p05": 5.320976341087234,
+          "bound_p95": 10.32314927740689,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 0.732,
+          "share_lower_median": 0.48789755809387647
+        },
+        "15": {
+          "bound_median": 7.287491759409341,
+          "bound_p05": 6.376959449423878,
+          "bound_p95": 10.028441775256153,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5126724127423539
+        },
+        "20": {
+          "bound_median": 7.754569374144559,
+          "bound_p05": 7.065921130067508,
+          "bound_p95": 9.79618073827635,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5429482044942211
+        },
+        "25": {
+          "bound_median": 8.095546353741597,
+          "bound_p05": 7.707499900178164,
+          "bound_p95": 9.35166042519292,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5645510666326881
+        }
+      }
+    },
+    "lenet snip@0.99 exact loss": {
+      "T_full": 30,
+      "bound_full": 8.559551875104903,
+      "share_lower_full": 0.5865343277423994,
+      "by_T": {
+        "10": {
+          "bound_median": 6.776288839617578,
+          "bound_p05": 5.402132935518481,
+          "bound_p95": 10.821864678376878,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 0.736,
+          "share_lower_median": 0.47618231263421185
+        },
+        "15": {
+          "bound_median": 7.505683176358605,
+          "bound_p05": 6.502828734183271,
+          "bound_p95": 10.262465553274545,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5227297959625682
+        },
+        "20": {
+          "bound_median": 7.904829938343681,
+          "bound_p05": 7.253445864027457,
+          "bound_p95": 9.878561989026442,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.5455760245307135
+        },
+        "25": {
+          "bound_median": 8.202124858180095,
+          "bound_p05": 7.834929836719296,
+          "bound_p95": 9.53497321582461,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.562793671093393
+        }
+      }
+    },
+    "connectome 100206 degree_preserving": {
+      "T_full": 40,
+      "bound_full": 12.13812518587119,
+      "share_lower_full": 0.9923998505550843,
+      "by_T": {
+        "10": {
+          "bound_median": 6.21764126694274,
+          "bound_p05": 4.339834795049354,
+          "bound_p95": 12.548884680857636,
+          "finite_share": 0.97,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9725473668604574
+        },
+        "15": {
+          "bound_median": 7.883569286734753,
+          "bound_p05": 5.622720638465709,
+          "bound_p95": 16.4806371861475,
+          "finite_share": 0.984,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9822576791488735
+        },
+        "20": {
+          "bound_median": 8.781659769661637,
+          "bound_p05": 6.718089310743374,
+          "bound_p95": 16.018964733970748,
+          "finite_share": 0.984,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9856395354801272
+        },
+        "25": {
+          "bound_median": 9.795695018068095,
+          "bound_p05": 7.659998749028087,
+          "bound_p95": 16.547049757464656,
+          "finite_share": 0.995,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9884073239451099
+        },
+        "30": {
+          "bound_median": 10.678710039505086,
+          "bound_p05": 8.71424472458168,
+          "bound_p95": 15.756388531853878,
+          "finite_share": 0.997,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9902119270476952
+        }
+      }
+    },
+    "connectome 100307 degree_preserving": {
+      "T_full": 40,
+      "bound_full": 9.352539035451233,
+      "share_lower_full": 0.9856742518975252,
+      "by_T": {
+        "10": {
+          "bound_median": 5.587828970767561,
+          "bound_p05": 3.8302002836524807,
+          "bound_p95": 12.714274787935889,
+          "finite_share": 0.969,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.961887614991643
+        },
+        "15": {
+          "bound_median": 6.831494181413281,
+          "bound_p05": 4.857717794832687,
+          "bound_p95": 13.842818322202028,
+          "finite_share": 0.983,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9736669330797341
+        },
+        "20": {
+          "bound_median": 7.474459598360192,
+          "bound_p05": 5.680064115060174,
+          "bound_p95": 13.793657313996173,
+          "finite_share": 0.989,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9778417510173913
+        },
+        "25": {
+          "bound_median": 8.026565514895774,
+          "bound_p05": 6.397145562572831,
+          "bound_p95": 12.785031969683988,
+          "finite_share": 0.997,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9806675746419528
+        },
+        "30": {
+          "bound_median": 8.560939719604214,
+          "bound_p05": 7.090934608566076,
+          "bound_p95": 12.888396763746996,
+          "finite_share": 0.999,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9829596775069975
+        }
+      }
+    },
+    "connectome 100408 degree_preserving": {
+      "T_full": 40,
+      "bound_full": 7.000309883305294,
+      "share_lower_full": 0.9832501777158146,
+      "by_T": {
+        "10": {
+          "bound_median": 4.324772875486866,
+          "bound_p05": 3.0403844160676754,
+          "bound_p95": 9.957107217952455,
+          "finite_share": 0.985,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9577309811426519
+        },
+        "15": {
+          "bound_median": 5.202319935075886,
+          "bound_p05": 3.7945505533116144,
+          "bound_p95": 9.583182338741949,
+          "finite_share": 0.994,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.970201648982729
+        },
+        "20": {
+          "bound_median": 5.684214037696186,
+          "bound_p05": 4.365943190260019,
+          "bound_p95": 10.060314356612091,
+          "finite_share": 0.997,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.974828948053676
+        },
+        "25": {
+          "bound_median": 6.130946558386603,
+          "bound_p05": 5.002639539693939,
+          "bound_p95": 9.535159905854679,
+          "finite_share": 0.999,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9783006634412951
+        },
+        "30": {
+          "bound_median": 6.439669157928954,
+          "bound_p05": 5.485251732082744,
+          "bound_p95": 8.95237024088397,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9802647816640697
+        }
+      }
+    },
+    "connectome 100610 degree_preserving": {
+      "T_full": 40,
+      "bound_full": 16.375709270502476,
+      "share_lower_full": 0.9942592368181736,
+      "by_T": {
+        "10": {
+          "bound_median": 7.93936901252974,
+          "bound_p05": 5.35445684888668,
+          "bound_p95": 17.03194907956881,
+          "finite_share": 0.96,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9766438908491597
+        },
+        "15": {
+          "bound_median": 9.7378141302807,
+          "bound_p05": 6.865610586682333,
+          "bound_p95": 22.656591628411448,
+          "finite_share": 0.972,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9842704985142142
+        },
+        "20": {
+          "bound_median": 11.324169813743573,
+          "bound_p05": 8.322398125309252,
+          "bound_p95": 20.861363742141002,
+          "finite_share": 0.968,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9882353062438584
+        },
+        "25": {
+          "bound_median": 12.657174503314806,
+          "bound_p05": 9.459496199674433,
+          "bound_p95": 24.351126932302847,
+          "finite_share": 0.988,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9905011255143856
+        },
+        "30": {
+          "bound_median": 14.049688575408341,
+          "bound_p05": 11.097548953275561,
+          "bound_p95": 24.38535109418072,
+          "finite_share": 0.994,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9922260376815809
+        }
+      }
+    },
+    "connectome 101006 degree_preserving": {
+      "T_full": 40,
+      "bound_full": 8.23362754408495,
+      "share_lower_full": 0.9865875969400846,
+      "by_T": {
+        "10": {
+          "bound_median": 4.977217985017491,
+          "bound_p05": 3.296592099846342,
+          "bound_p95": 11.13691709013915,
+          "finite_share": 0.966,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9653708223430215
+        },
+        "15": {
+          "bound_median": 5.815108734037901,
+          "bound_p05": 4.244395059005259,
+          "bound_p95": 11.66508638435561,
+          "finite_share": 0.97,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.974092290831605
+        },
+        "20": {
+          "bound_median": 6.625126970453509,
+          "bound_p05": 4.990554098820053,
+          "bound_p95": 12.096746693468285,
+          "finite_share": 0.987,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9796566598846954
+        },
+        "25": {
+          "bound_median": 7.076624563440266,
+          "bound_p05": 5.531340562474812,
+          "bound_p95": 11.832757105714293,
+          "finite_share": 0.995,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9819611923786498
+        },
+        "30": {
+          "bound_median": 7.375516997302791,
+          "bound_p05": 6.250628937986383,
+          "bound_p95": 10.970512963791279,
+          "finite_share": 0.998,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.983346071280883
+        }
+      }
+    },
+    "connectome 100206 annealed": {
+      "T_full": 40,
+      "bound_full": 2.0102455792637954,
+      "share_lower_full": 0.9021551071347916,
+      "by_T": {
+        "10": {
+          "bound_median": 1.5415651551506873,
+          "bound_p05": 1.0922209264537734,
+          "bound_p95": 2.471792883600212,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8455198922744636
+        },
+        "15": {
+          "bound_median": 1.6952091532134264,
+          "bound_p05": 1.3292897711474627,
+          "bound_p95": 2.4769194540597734,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.868100288821074
+        },
+        "20": {
+          "bound_median": 1.7589645212547964,
+          "bound_p05": 1.4841999386178537,
+          "bound_p95": 2.3963608110285035,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8757637088244361
+        },
+        "25": {
+          "bound_median": 1.8385364757004572,
+          "bound_p05": 1.6199844955153977,
+          "bound_p95": 2.400562395503088,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8850456093521644
+        },
+        "30": {
+          "bound_median": 1.9010881402969475,
+          "bound_p05": 1.749269470344878,
+          "bound_p95": 2.3296015767646865,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8916884572286898
+        }
+      }
+    },
+    "connectome 100307 annealed": {
+      "T_full": 40,
+      "bound_full": 3.71207253656909,
+      "share_lower_full": 0.9179686397039404,
+      "by_T": {
+        "10": {
+          "bound_median": 2.673314977237413,
+          "bound_p05": 2.0154679264009565,
+          "bound_p95": 4.256799428960443,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8531778439777808
+        },
+        "15": {
+          "bound_median": 3.040026621693195,
+          "bound_p05": 2.441975852093967,
+          "bound_p95": 4.091208078639037,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8824471258569201
+        },
+        "20": {
+          "bound_median": 3.2544023426805406,
+          "bound_p05": 2.7461143180960024,
+          "bound_p95": 4.20313129612881,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8958009872026295
+        },
+        "25": {
+          "bound_median": 3.392723425992507,
+          "bound_p05": 2.9923204288932235,
+          "bound_p95": 4.124472217845365,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9032556365424301
+        },
+        "30": {
+          "bound_median": 3.5092355738867607,
+          "bound_p05": 3.1860581456899344,
+          "bound_p95": 4.068530170156983,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9089975342074137
+        }
+      }
+    },
+    "connectome 100408 annealed": {
+      "T_full": 40,
+      "bound_full": 4.214045350433359,
+      "share_lower_full": 0.9553033008081206,
+      "by_T": {
+        "10": {
+          "bound_median": 2.9147141959029685,
+          "bound_p05": 2.1958478919279885,
+          "bound_p95": 4.633322610002892,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9109622561618034
+        },
+        "15": {
+          "bound_median": 3.3312589267581867,
+          "bound_p05": 2.6917937680679334,
+          "bound_p95": 4.610691009754858,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9303121230874271
+        },
+        "20": {
+          "bound_median": 3.6506805497789876,
+          "bound_p05": 3.0441581904281954,
+          "bound_p95": 4.708841919559048,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9413255855078899
+        },
+        "25": {
+          "bound_median": 3.838725581492347,
+          "bound_p05": 3.339408480818856,
+          "bound_p95": 4.679792137068687,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9466218832231252
+        },
+        "30": {
+          "bound_median": 3.9701319522258807,
+          "bound_p05": 3.575752055732471,
+          "bound_p95": 4.645685122187298,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9499070581716373
+        }
+      }
+    },
+    "connectome 100610 annealed": {
+      "T_full": 40,
+      "bound_full": 2.2947817032695417,
+      "share_lower_full": 0.9405453375609892,
+      "by_T": {
+        "10": {
+          "bound_median": 1.6130362351702967,
+          "bound_p05": 1.2696689492804722,
+          "bound_p95": 2.3036423752975064,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.8866066277203153
+        },
+        "15": {
+          "bound_median": 1.8438647594274722,
+          "bound_p05": 1.5410251031939308,
+          "bound_p95": 2.4183710805758754,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9107823712104521
+        },
+        "20": {
+          "bound_median": 2.0022780917925633,
+          "bound_p05": 1.7328030396200804,
+          "bound_p95": 2.4990567719737755,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9233334007903311
+        },
+        "25": {
+          "bound_median": 2.10562829174751,
+          "bound_p05": 1.885805148378838,
+          "bound_p95": 2.4448533514518167,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9301612381036735
+        },
+        "30": {
+          "bound_median": 2.1844044153928,
+          "bound_p05": 2.0019350152521573,
+          "bound_p95": 2.4364738998095836,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9347878731966122
+        }
+      }
+    },
+    "connectome 101006 annealed": {
+      "T_full": 40,
+      "bound_full": 2.986157176007766,
+      "share_lower_full": 0.955146961982962,
+      "by_T": {
+        "10": {
+          "bound_median": 2.0611844816931093,
+          "bound_p05": 1.5771120852022193,
+          "bound_p95": 3.396645362895702,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9103165689891914
+        },
+        "15": {
+          "bound_median": 2.3558280180516924,
+          "bound_p05": 1.9177200096423457,
+          "bound_p95": 3.464777197370097,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9298008044986166
+        },
+        "20": {
+          "bound_median": 2.5545186654984304,
+          "bound_p05": 2.1674462001150836,
+          "bound_p95": 3.4449303730526215,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9396606339098594
+        },
+        "25": {
+          "bound_median": 2.722479557489035,
+          "bound_p05": 2.373490981460683,
+          "bound_p95": 3.3090099167749085,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9465242943615296
+        },
+        "30": {
+          "bound_median": 2.8108955718620683,
+          "bound_p05": 2.5581855108077827,
+          "bound_p95": 3.290820227087327,
+          "finite_share": 1.0,
+          "same_sign_share": 1.0,
+          "beyond_wiring_share": 1.0,
+          "share_lower_median": 0.9496476977387669
+        }
+      }
+    }
+  }
+}

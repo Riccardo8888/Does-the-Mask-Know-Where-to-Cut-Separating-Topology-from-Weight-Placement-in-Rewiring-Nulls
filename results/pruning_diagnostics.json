@@ -1,0 +1,316 @@
+{
+  "provenance": {
+    "argv": [
+      "scripts/run_pruning_case.py",
+      "--diagnostics-only",
+      "--out",
+      "results/pruning_diagnostics.json"
+    ],
+    "args": {
+      "dataset": "mnist",
+      "model": "lenet_300_100",
+      "methods": [
+        "random",
+        "magnitude",
+        "snip",
+        "grasp",
+        "synflow"
+      ],
+      "sparsities": [
+        0.9,
+        0.95,
+        0.98,
+        0.99
+      ],
+      "families": [
+        "literal"
+      ],
+      "n_nulls": 40,
+      "n_draws": 20,
+      "epochs": 40,
+      "batch_size": 128,
+      "optimizer": "sgd",
+      "lr": 0.1,
+      "momentum": 0.0,
+      "weight_decay": 0.0,
+      "group": 64,
+      "sequential": false,
+      "variance_cells": [],
+      "variance_topologies": 30,
+      "variance_draws": 20,
+      "diagnostics_only": true,
+      "cache": "<repo>\\results\\pruning_scores.jsonl",
+      "out": "results/pruning_diagnostics.json"
+    },
+    "python": "3.14.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.4.2",
+    "torch": "2.11.0+cu128",
+    "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "utc": "2026-08-23T13:43:39Z"
+  },
+  "config": {
+    "fingerprint": "057daf019eae16f39e9eddba",
+    "dataset": "mnist",
+    "model": "lenet_300_100",
+    "epochs": 40,
+    "batch_size": 128,
+    "optimizer": "sgd",
+    "lr": 0.1,
+    "momentum": 0.0,
+    "weight_decay": 0.0,
+    "milestones": [],
+    "gamma": 0.1,
+    "init_seed": 0,
+    "data_seed": 0,
+    "device": "cuda",
+    "matmul_precision": "high",
+    "deterministic": true,
+    "augment": true,
+    "eval_batch_size": 2000
+  },
+  "diagnostics": [
+    {
+      "method": "random",
+      "sparsity": 0.9,
+      "placement_z": 0.9195886319388966,
+      "magnitude_atypicality": 0.0033183826382503427,
+      "layer_density": [
+        0.10014880952380953,
+        0.09936666666666667,
+        0.084
+      ],
+      "achieved_sparsity": 0.9
+    },
+    {
+      "method": "random",
+      "sparsity": 0.95,
+      "placement_z": 0.4569455846580759,
+      "magnitude_atypicality": 0.002764802035820298,
+      "layer_density": [
+        0.04994047619047619,
+        0.05096666666666667,
+        0.035
+      ],
+      "achieved_sparsity": 0.95
+    },
+    {
+      "method": "random",
+      "sparsity": 0.98,
+      "placement_z": -0.12904096111495897,
+      "magnitude_atypicality": 0.00022608476864066952,
+      "layer_density": [
+        0.019902210884353743,
+        0.0209,
+        0.016
+      ],
+      "achieved_sparsity": 0.98
+    },
+    {
+      "method": "random",
+      "sparsity": 0.99,
+      "placement_z": -0.035423568970146646,
+      "magnitude_atypicality": 0.0002583856054236648,
+      "layer_density": [
+        0.009948979591836734,
+        0.010533333333333334,
+        0.006
+      ],
+      "achieved_sparsity": 0.99
+    },
+    {
+      "method": "magnitude",
+      "sparsity": 0.9,
+      "placement_z": 323.93954910991556,
+      "magnitude_atypicality": 2.142404455340772,
+      "layer_density": [
+        0.07636904761904761,
+        0.27053333333333335,
+        0.542
+      ],
+      "achieved_sparsity": 0.9
+    },
+    {
+      "method": "magnitude",
+      "sparsity": 0.95,
+      "placement_z": 254.94551981289135,
+      "magnitude_atypicality": 2.7027534516953495,
+      "layer_density": [
+        0.03135204081632653,
+        0.18206666666666665,
+        0.474
+      ],
+      "achieved_sparsity": 0.95
+    },
+    {
+      "method": "magnitude",
+      "sparsity": 0.98,
+      "placement_z": 175.04056259325125,
+      "magnitude_atypicality": 3.469190275784095,
+      "layer_density": [
+        0.00826530612244898,
+        0.10006666666666666,
+        0.378
+      ],
+      "achieved_sparsity": 0.98
+    },
+    {
+      "method": "magnitude",
+      "sparsity": 0.99,
+      "placement_z": 128.77822321760453,
+      "magnitude_atypicality": 4.0922369621733345,
+      "layer_density": [
+        0.0024404761904761904,
+        0.05946666666666667,
+        0.304
+      ],
+      "achieved_sparsity": 0.99
+    },
+    {
+      "method": "snip",
+      "sparsity": 0.9,
+      "placement_z": 158.3070572107848,
+      "magnitude_atypicality": 1.1411271155556109,
+      "layer_density": [
+        0.07584183673469387,
+        0.2702333333333333,
+        0.675
+      ],
+      "achieved_sparsity": 0.9
+    },
+    {
+      "method": "snip",
+      "sparsity": 0.95,
+      "placement_z": 120.20902860332157,
+      "magnitude_atypicality": 1.4237878325329874,
+      "layer_density": [
+        0.03164965986394558,
+        0.17603333333333335,
+        0.585
+      ],
+      "achieved_sparsity": 0.95
+    },
+    {
+      "method": "snip",
+      "sparsity": 0.98,
+      "placement_z": 81.60209596778422,
+      "magnitude_atypicality": 1.861403690411393,
+      "layer_density": [
+        0.008835034013605442,
+        0.09236666666666667,
+        0.475
+      ],
+      "achieved_sparsity": 0.98
+    },
+    {
+      "method": "snip",
+      "sparsity": 0.99,
+      "placement_z": 59.40183529812398,
+      "magnitude_atypicality": 2.2673805875777098,
+      "layer_density": [
+        0.002614795918367347,
+        0.05506666666666667,
+        0.395
+      ],
+      "achieved_sparsity": 0.99
+    },
+    {
+      "method": "grasp",
+      "sparsity": 0.9,
+      "placement_z": 134.8921548449147,
+      "magnitude_atypicality": 1.0255511870832144,
+      "layer_density": [
+        0.07210884353741497,
+        0.29933333333333334,
+        0.68
+      ],
+      "achieved_sparsity": 0.9
+    },
+    {
+      "method": "grasp",
+      "sparsity": 0.95,
+      "placement_z": 106.30326180622926,
+      "magnitude_atypicality": 1.3729969080852527,
+      "layer_density": [
+        0.026777210884353742,
+        0.2122,
+        0.646
+      ],
+      "achieved_sparsity": 0.95
+    },
+    {
+      "method": "grasp",
+      "sparsity": 0.98,
+      "placement_z": 79.66686764851504,
+      "magnitude_atypicality": 1.984056167991297,
+      "layer_density": [
+        0.005833333333333334,
+        0.1119,
+        0.595
+      ],
+      "achieved_sparsity": 0.98
+    },
+    {
+      "method": "grasp",
+      "sparsity": 0.99,
+      "placement_z": 61.90435839933173,
+      "magnitude_atypicality": 2.526682058740501,
+      "layer_density": [
+        0.00116921768707483,
+        0.06196666666666667,
+        0.528
+      ],
+      "achieved_sparsity": 0.99
+    },
+    {
+      "method": "synflow",
+      "sparsity": 0.9,
+      "placement_z": 224.6515059349025,
+      "magnitude_atypicality": 1.561859792494368,
+      "layer_density": [
+        0.0704889455782313,
+        0.30256666666666665,
+        0.964
+      ],
+      "achieved_sparsity": 0.9
+    },
+    {
+      "method": "synflow",
+      "sparsity": 0.95,
+      "placement_z": 156.70135756193883,
+      "magnitude_atypicality": 1.701252419919996,
+      "layer_density": [
+        0.0332312925170068,
+        0.15216666666666667,
+        0.929
+      ],
+      "achieved_sparsity": 0.95
+    },
+    {
+      "method": "synflow",
+      "sparsity": 0.98,
+      "placement_z": 95.76601124635901,
+      "magnitude_atypicality": 1.8928031587677214,
+      "layer_density": [
+        0.012083333333333333,
+        0.055433333333333334,
+        0.819
+      ],
+      "achieved_sparsity": 0.98
+    },
+    {
+      "method": "synflow",
+      "sparsity": 0.99,
+      "placement_z": 64.23997776960485,
+      "magnitude_atypicality": 2.1348168796678455,
+      "layer_density": [
+        0.005505952380952381,
+        0.02493333333333333,
+        0.619
+      ],
+      "achieved_sparsity": 0.99
+    }
+  ],
+  "cells": [],
+  "variance": []
+}
